@@ -1,0 +1,139 @@
+magic
+tech scmos
+timestamp 1796186741
+<< metal1 >>
+rect -19 74 365 79
+rect -19 -9 -13 74
+rect 15 46 21 74
+rect 94 53 100 60
+rect 141 58 145 74
+rect 225 48 230 74
+rect 317 49 348 53
+rect 360 43 365 74
+rect 49 19 55 33
+rect 97 29 129 33
+rect 97 28 133 29
+rect -4 15 0 19
+rect 36 15 55 19
+rect 95 12 105 16
+rect 101 -6 105 12
+rect -19 -15 6 -9
+rect -20 -84 -13 -15
+rect 112 -33 117 28
+rect 123 25 133 28
+rect 168 25 181 30
+rect 123 24 129 25
+rect 48 -37 71 -33
+rect 36 -38 71 -37
+rect 100 -38 117 -33
+rect 36 -42 55 -38
+rect 137 -74 142 9
+rect 181 -39 186 25
+rect 267 21 277 26
+rect 317 21 348 26
+rect 213 17 216 21
+rect 254 17 272 21
+rect 342 14 348 21
+rect 342 10 356 14
+rect 391 10 401 14
+rect 407 10 429 15
+rect 181 -43 218 -39
+rect 253 -43 278 -39
+rect 342 -42 348 10
+rect 406 9 429 10
+rect 272 -48 283 -43
+rect 324 -48 348 -42
+rect 241 -74 246 -58
+rect 322 -64 349 -60
+rect 356 -64 357 -60
+rect 383 -74 388 -6
+rect 124 -79 388 -74
+rect -20 -90 8 -84
+rect 124 -129 129 -79
+rect 36 -133 129 -129
+<< m2contact >>
+rect 94 47 101 53
+rect 348 47 355 53
+rect -9 14 -4 19
+rect 100 -11 108 -6
+rect 181 25 186 30
+rect 94 -54 101 -49
+rect 207 17 213 23
+rect 401 10 407 15
+rect 311 4 317 9
+rect 321 -20 327 -15
+rect 349 -64 356 -58
+rect -2 -117 4 -112
+<< metal2 >>
+rect -9 63 186 69
+rect -9 19 -4 63
+rect 101 47 125 53
+rect 119 -50 125 47
+rect 181 30 186 63
+rect 207 60 407 66
+rect 207 23 212 60
+rect 400 15 407 60
+rect 400 10 401 15
+rect 317 8 337 9
+rect 317 4 338 8
+rect 331 -15 338 4
+rect 327 -20 338 -15
+rect 101 -54 125 -50
+rect 119 -112 125 -54
+rect 331 -112 338 -20
+rect 38 -117 338 -112
+<< metal3 >>
+rect -44 -117 4 -112
+rect -20 -137 -15 -117
+rect 102 -137 108 -6
+rect 349 -137 355 53
+rect -20 -142 355 -137
+use inv  inv_0
+timestamp 1796106156
+transform 1 0 12 0 1 -57
+box -12 -3 28 48
+use inv  inv_1
+timestamp 1796106156
+transform 1 0 14 0 1 -132
+box -12 -3 28 48
+use transmission  transmission_0
+timestamp 1796121098
+transform 1 0 73 0 1 -50
+box -20 -6 40 46
+use inv  inv_3
+timestamp 1796106156
+transform 1 0 228 0 1 -58
+box -12 -3 28 48
+use transmission  transmission_1
+timestamp 1796121098
+transform 1 0 296 0 1 -60
+box -20 -6 40 46
+use weakinv  weakinv_0
+timestamp 1796109530
+transform 1 0 11 0 1 0
+box -11 0 27 46
+use weaktransmission  weaktransmission_0
+timestamp 1796127623
+transform 1 0 69 0 1 19
+box -14 -9 28 43
+use inv  inv_2
+timestamp 1796106156
+transform 1 0 143 0 1 10
+box -12 -3 28 48
+use weakinv  weakinv_1
+timestamp 1796109530
+transform 1 0 227 0 1 2
+box -11 0 27 46
+use weaktransmission  weaktransmission_1
+timestamp 1796127623
+transform 1 0 289 0 1 12
+box -14 -9 28 43
+use inv  inv_4
+timestamp 1796106156
+transform 1 0 366 0 1 -5
+box -12 -3 28 48
+<< labels >>
+rlabel space -44 -118 -40 -112 3 CLK
+rlabel space 426 9 430 15 7 Q
+rlabel space 193 -43 197 -37 1 Qm
+<< end >>

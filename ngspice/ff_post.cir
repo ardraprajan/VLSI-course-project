@@ -1,0 +1,82 @@
+* SPICE3 file created from ff.ext - technology: scmos
+
+.include TSMC_180nm.txt
+.option scale=0.09u
+.global vdd gnd
+
+VDD vdd gnd 1.8
+
+Vgnd0 m1_36_n133# gnd 0
+Vgnd1 inv_0/a_0_7# gnd 0
+Vgnd2 weakinv_0/a_0_8# gnd 0
+Vgnd3 weakinv_1/a_0_8# gnd 0
+
+Vclk_t1 m1_n2_n117# m1_95_12# 0
+Vclk_t3 m1_n2_n117# transmission_1/A 0
+Vclkb_t1 inv_1/a_7_7# transmission_0/A 0
+Vclkb_t4 inv_1/a_7_7# weaktransmission_1/Abar 0
+
+VCLK m1_n2_n117# gnd PULSE(0 1.8 1n 50p 50p 1.95n 4n)
+VD inv_0/a_1_15# gnd PULSE(0 1.8 0.5n 50p 50p 4n 8n)
+
+M1000 weaktransmission_0/cout transmission_0/A weaktransmission_0/cin weaktransmission_0/w_n6_17# CMOSP w=5 l=2
++  ad=80 pd=52 as=50 ps=40
+M1001 weaktransmission_0/cout m1_95_12# weaktransmission_0/cin Gnd CMOSN w=4 l=2
++  ad=45 pd=38 as=40 ps=36
+M1002 weaktransmission_1/cout weaktransmission_1/Abar weaktransmission_1/cin weaktransmission_1/w_n6_17# CMOSP w=5 l=2
++  ad=80 pd=52 as=50 ps=40
+M1003 weaktransmission_1/cout transmission_0/A weaktransmission_1/cin Gnd CMOSN w=4 l=2
++  ad=45 pd=38 as=40 ps=36
+M1004 m1_36_n42# inv_0/a_1_15# VDD inv_0/w_n6_20# CMOSP w=11 l=2
++  ad=110 pd=64 as=325 ps=200
+M1005 m1_36_n42# inv_0/a_1_15# inv_0/a_0_7# Gnd CMOSN w=5 l=2
++  ad=50 pd=40 as=25 ps=20
+M1006 inv_1/a_7_7# m1_n2_n117# VDD inv_1/w_n6_20# CMOSP w=11 l=2
++  ad=55 pd=32 as=0 ps=0
+M1007 inv_1/a_7_7# m1_n2_n117# m1_36_n133# Gnd CMOSN w=5 l=2
++  ad=25 pd=20 as=100 ps=80
+M1008 m1_n9_14# weaktransmission_0/cout VDD inv_2/w_n6_20# CMOSP w=11 l=2
++  ad=55 pd=32 as=0 ps=0
+M1009 m1_n9_14# weaktransmission_0/cout m1_36_n133# Gnd CMOSN w=5 l=2
++  ad=25 pd=20 as=0 ps=0
+M1010 weaktransmission_0/cout m1_95_12# m1_36_n42# transmission_0/w_n6_20# CMOSP w=11 l=2
++  ad=0 pd=0 as=0 ps=0
+M1011 weaktransmission_0/cout transmission_0/A m1_36_n42# Gnd CMOSN w=5 l=2
++  ad=0 pd=0 as=0 ps=0
+M1012 weaktransmission_1/cout transmission_0/A m1_253_n43# transmission_1/w_n6_20# CMOSP w=11 l=2
++  ad=0 pd=0 as=110 ps=64
+M1013 weaktransmission_1/cout transmission_1/A m1_253_n43# Gnd CMOSN w=5 l=2
++  ad=0 pd=0 as=50 ps=40
+M1014 m1_253_n43# m1_n9_14# VDD inv_3/w_n6_20# CMOSP w=11 l=2
++  ad=0 pd=0 as=0 ps=0
+M1015 m1_253_n43# m1_n9_14# m1_36_n133# Gnd CMOSN w=5 l=2
++  ad=0 pd=0 as=0 ps=0
+M1016 m1_207_17# weaktransmission_1/cout VDD inv_4/w_n6_20# CMOSP w=11 l=2
++  ad=55 pd=32 as=0 ps=0
+M1017 m1_207_17# weaktransmission_1/cout m1_36_n133# Gnd CMOSN w=5 l=2
++  ad=25 pd=20 as=0 ps=0
+M1018 weaktransmission_1/cin m1_207_17# VDD weakinv_1/w_n6_20# CMOSP w=5 l=2
++  ad=0 pd=0 as=0 ps=0
+M1019 weaktransmission_1/cin m1_207_17# weakinv_1/a_0_8# Gnd CMOSN w=4 l=2
++  ad=0 pd=0 as=20 ps=18
+M1020 weaktransmission_0/cin m1_n9_14# VDD weakinv_0/w_n6_20# CMOSP w=5 l=2
++  ad=0 pd=0 as=0 ps=0
+M1021 weaktransmission_0/cin m1_n9_14# weakinv_0/a_0_8# Gnd CMOSN w=4 l=2
++  ad=0 pd=0 as=20 ps=18
+C0 m1_n9_14# Gnd 1.02fF
+C1 transmission_0/A Gnd 2.36fF
+
+.tran 2p 12n
+
+.control
+run
+meas tran tcq_rise TRIG v("m1_n2_n117#") VAL=0.9 RISE=1 TARG v("m1_207_17#") VAL=0.9 RISE=1
+meas tran tcq_fall TRIG v("m1_n2_n117#") VAL=0.9 RISE=2 TARG v("m1_207_17#") VAL=0.9 FALL=1
+print tcq_rise tcq_fall
+
+let vclk = v("m1_n2_n117#") + 4
+let vd   = v("inv_0/a_1_15#") + 2
+let vq   = v("m1_207_17#")
+plot vclk vd vq
+.endc
+.end

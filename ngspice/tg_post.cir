@@ -1,0 +1,30 @@
+* SPICE3 file created from transmission.ext - technology: scmos
+.include TSMC_180nm.txt
+.option scale=0.09u
+.global vdd gnd
+
+VDD vdd gnd 1.8
+Ven A gnd 1.8
+Venb a_5_23# gnd 0
+Vin a_0_3# gnd PULSE(0 1.8 1n 50p 50p 2n 4n)
+
+M1000 a_7_3# a_5_23# a_0_3# w_n6_20# CMOSP w=11 l=2
++  ad=55 pd=32 as=55 ps=32
+M1001 a_7_3# A a_0_3# Gnd CMOSN w=5 l=2
++  ad=25 pd=20 as=25 ps=20
+
+.tran 1p 6n
+.control
+run
+let vin = v(a_0_3#)
+let vout = v(a_7_3#)
+
+meas tran tplh TRIG vin VAL=0.9 RISE=1 TARG vout VAL=0.9 RISE=1
+meas tran tphl TRIG vin VAL=0.9 FALL=1 TARG vout VAL=0.9 FALL=1
+let tp = (tplh + tphl) / 2
+print tplh tphl tp
+
+plot vin vout
+.endc
+
+.end

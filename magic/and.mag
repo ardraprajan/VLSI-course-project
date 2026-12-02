@@ -1,0 +1,20 @@
+magic
+tech scmos
+timestamp 1796144773
+<< metal1 >>
+rect 48 51 69 55
+rect 53 25 56 37
+rect 53 21 58 25
+rect 63 4 68 6
+rect 48 0 68 4
+use weakinv  weakinv_0
+timestamp 1796109530
+transform 1 0 69 0 1 6
+box -11 0 27 46
+use nand  nand_0
+timestamp 1796143947
+transform 1 0 6 0 1 11
+box -6 -11 50 44
+<< labels >>
+rlabel space 93 22 95 24 7 and_out
+<< end >>

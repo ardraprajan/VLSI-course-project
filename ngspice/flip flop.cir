@@ -1,0 +1,136 @@
+.include TSMC_180nm.txt
+
+.param W = 0.48u
+.param Wp = 2*W
+.param L = 0.18u
+.param tr = 50p
+
+.global vdd gnd
+
+VDD vdd gnd 1.8
+
+.option method=gear
+.option maxord=2
+
+* CMOS inverter
+.subckt inv y x
+MP1 y x vdd vdd CMOSP W={Wp} L={L} AS={2.5*Wp*L} AD={2.5*Wp*L} PS={5*L+2*Wp} PD={5*L+2*Wp}
+MN1 y x gnd gnd CMOSN W={W} L={L} AS={2.5*W*L} AD={2.5*W*L} PS={5*L+2*W} PD={5*L+2*W}
+.ends inv
+
+* Weak inverter
+.subckt inv_weak y x
+MP1 y x vdd vdd CMOSP W={0.5*Wp} L={L} AS={1.25*Wp*L} AD={1.25*Wp*L} PS={5*L+Wp} PD={5*L+Wp}
+MN1 y x gnd gnd CMOSN W={0.5*W} L={L} AS={1.25*W*L} AD={1.25*W*L} PS={5*L+W} PD={5*L+W}
+.ends inv_weak
+
+* Transmission gate
+.subckt tg a y gn gp
+MN1 a gn y gnd CMOSN W={W} L={L} AS={2.5*W*L} AD={2.5*W*L} PS={5*L+2*W} PD={5*L+2*W}
+MP1 a gp y vdd CMOSP W={Wp} L={L} AS={2.5*Wp*L} AD={2.5*Wp*L} PS={5*L+2*Wp} PD={5*L+2*Wp}
+.ends tg
+
+* Weak transmission gate
+.subckt tg_weak a y gn gp
+MN1 a gn y gnd CMOSN W={0.5*W} L={L} AS={1.25*W*L} AD={1.25*W*L} PS={5*L+W} PD={5*L+W}
+MP1 a gp y vdd CMOSP W={0.5*Wp} L={L} AS={1.25*Wp*L} AD={1.25*Wp*L} PS={5*L+W} PD={5*L+W}
+.ends tg_weak
+
+* Positive-edge-triggered master-slave transmission-gate DFF
+.subckt dff q d clk
+XCLK_INV clkb clk inv
+XI1 d_b d inv
+XT1 d_b m_in clkb clk tg
+XI3 qm m_in inv
+XI2 qm_b qm inv_weak
+XT2 qm_b m_in clk clkb tg_weak
+XI4 qm_b2 qm inv
+XT3 qm_b2 s_in clk clkb tg
+XI6 q s_in inv
+XI5 q_b q inv_weak
+XT4 q_b s_in clkb clk tg_weak
+.ends dff
+
+Vclk clk gnd PULSE(0 1.8 2n {tr} {tr} 1.95n 4n)
+
+Vd_ref d_ref gnd PULSE(0 1.8 1n {tr} {tr} 4n 8n)
+XDFF_REF q_ref d_ref clk dff
+
+Vd80 d80 gnd PWL(0 0 1.9445n 0 1.9455n 1.8)
+Vd78 d78 gnd PWL(0 0 1.9465n 0 1.9475n 1.8)
+Vd76 d76 gnd PWL(0 0 1.9485n 0 1.9495n 1.8)
+Vd74 d74 gnd PWL(0 0 1.9505n 0 1.9515n 1.8)
+Vd72 d72 gnd PWL(0 0 1.9525n 0 1.9535n 1.8)
+Vd70 d70 gnd PWL(0 0 1.9545n 0 1.9555n 1.8)
+
+XDFF80 q80 d80 clk dff
+XDFF78 q78 d78 clk dff
+XDFF76 q76 d76 clk dff
+XDFF74 q74 d74 clk dff
+XDFF72 q72 d72 clk dff
+XDFF70 q70 d70 clk dff
+
+Vh5   h5   gnd PWL(0 1.8 2.02745n 1.8 2.02755n 0)
+Vh10  h10  gnd PWL(0 1.8 2.03245n 1.8 2.03255n 0)
+Vh15  h15  gnd PWL(0 1.8 2.03745n 1.8 2.03755n 0)
+Vh20  h20  gnd PWL(0 1.8 2.04245n 1.8 2.04255n 0)
+Vh30  h30  gnd PWL(0 1.8 2.05245n 1.8 2.05255n 0)
+Vh40  h40  gnd PWL(0 1.8 2.06245n 1.8 2.06255n 0)
+Vh50  h50  gnd PWL(0 1.8 2.07245n 1.8 2.07255n 0)
+Vh75  h75  gnd PWL(0 1.8 2.09745n 1.8 2.09755n 0)
+Vh100 h100 gnd PWL(0 1.8 2.12245n 1.8 2.12255n 0)
+
+XDFFH5   qh5   h5   clk dff
+XDFFH10  qh10  h10  clk dff
+XDFFH15  qh15  h15  clk dff
+XDFFH20  qh20  h20  clk dff
+XDFFH30  qh30  h30  clk dff
+XDFFH40  qh40  h40  clk dff
+XDFFH50  qh50  h50  clk dff
+XDFFH75  qh75  h75  clk dff
+XDFFH100 qh100 h100 clk dff
+
+.save v(clk) v(q_ref) v(q80) v(q78) v(q76) v(q74) v(q72) v(q70)
+.save v(qh5) v(qh10) v(qh15) v(qh20) v(qh30) v(qh40) v(qh50) v(qh75) v(qh100)
+
+.tran 1p 8n
+
+.control
+set hcopypscolor = 1
+set color0=white
+set color1=black
+
+run
+
+meas tran tcq_rise TRIG v(clk) VAL=0.9 RISE=1 TARG v(q_ref) VAL=0.9 RISE=1
+meas tran tcq_fall TRIG v(clk) VAL=0.9 RISE=2 TARG v(q_ref) VAL=0.9 FALL=1
+let tcq_avg = (tcq_rise + tcq_fall) / 2
+print tcq_rise tcq_fall tcq_avg
+
+meas tran setup_80ps FIND v(q80) AT=2.525n
+meas tran setup_78ps FIND v(q78) AT=2.525n
+meas tran setup_76ps FIND v(q76) AT=2.525n
+meas tran setup_74ps FIND v(q74) AT=2.525n
+meas tran setup_72ps FIND v(q72) AT=2.525n
+meas tran setup_70ps FIND v(q70) AT=2.525n
+
+meas tran hold_5ps   FIND v(qh5)   AT=2.525n
+meas tran hold_10ps  FIND v(qh10)  AT=2.525n
+meas tran hold_15ps  FIND v(qh15)  AT=2.525n
+meas tran hold_20ps  FIND v(qh20)  AT=2.525n
+meas tran hold_30ps  FIND v(qh30)  AT=2.525n
+meas tran hold_40ps  FIND v(qh40)  AT=2.525n
+meas tran hold_50ps  FIND v(qh50)  AT=2.525n
+meas tran hold_75ps  FIND v(qh75)  AT=2.525n
+meas tran hold_100ps FIND v(qh100) AT=2.525n
+
+* setup sweep
+set curplottitle = Refined_Setup_Time_Sweep
+plot v(clk) v(q80) v(q78) v(q76) v(q74) v(q72) v(q70) xlimit 1.9n 2.7n
+
+* hold sweep
+set curplottitle = Fine_Hold_Time_Sweep
+plot v(clk) v(qh5) v(qh10) v(qh15) v(qh20) v(qh30) v(qh40) v(qh50) v(qh75) v(qh100) xlimit 1.9n 2.7n
+
+.endc
+.end

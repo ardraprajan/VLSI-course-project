@@ -1,0 +1,27 @@
+* SPICE3 file created from nand.ext - technology: scmos
+.include TSMC_180nm.txt
+.option scale=0.09u
+.global vdd gnd
+
+VDD vdd gnd 1.8
+VA A gnd PULSE(0 1.8 1n 50p 50p 2n 4n)
+VB a_5_n3# gnd PULSE(0 1.8 2n 50p 50p 4n 8n)
+
+M1000 vdd a_5_n3# out w_n6_17# CMOSP w=5 l=2
++  ad=50 pd=40 as=50 ps=40
+M1001 a_7_0# a_5_n3# out Gnd CMOSN w=5 l=2
++  ad=50 pd=40 as=25 ps=20
+M1002 GND A a_7_0# Gnd CMOSN w=5 l=2
++  ad=25 pd=20 as=0 ps=0
+M1003 vdd A out w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=0 ps=0
+
+.tran 1p 10n
+.control
+run
+let vinA = v(A) + 4
+let vinB = v(a_5_n3#) + 2
+let vout = v(out)
+plot vinA vinB vout
+.endc
+.end

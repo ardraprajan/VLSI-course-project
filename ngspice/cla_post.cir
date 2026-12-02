@@ -1,0 +1,1470 @@
+* SPICE3 file created from cla4.ext - technology: scmos
+
+.include TSMC_180nm.txt
+.option scale=0.09u
+.global vdd gnd
+
+VDD vdd gnd 1.8
+VDD_SHORT c1_1/g vdd 0
+
+VA0 xor_0/m1_0_15# gnd 1.8
+VA1 xor_1/m1_0_15# gnd 1.8
+VA2 xor_2/m1_0_15# gnd 1.8
+VA3 xor_3/m1_0_15# gnd 1.8
+
+VB0 xor_0/B gnd 0
+VB1 xor_1/B gnd 0
+VB2 xor_2/B gnd 0
+VB3 xor_3/B gnd 0
+
+VCIN c1_0/a_n2_n19# gnd PULSE(0 1.8 2n 50p 50p 4n 8n)
+
+M1000 xor_0/nand_0/A xor_0/m1_3_n43# c1_1/g xor_0/weakinv_1/w_n6_20# CMOSP w=5 l=2
++  ad=25 pd=20 as=1824 ps=1412
+M1001 xor_0/nand_0/A xor_0/m1_3_n43# c1_1/g Gnd CMOSN w=4 l=2
++  ad=20 pd=18 as=1500 ps=1200
+M1002 xor_0/m1_33_10# xor_0/m1_0_15# c1_1/g xor_0/weakinv_0/w_n6_20# CMOSP w=5 l=2
++  ad=25 pd=20 as=0 ps=0
+M1003 xor_0/m1_33_10# xor_0/m1_0_15# c1_1/g Gnd CMOSN w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1004 c1_1/g xor_0/m1_0_15# xor_0/nand_0/a_0_0# xor_0/nand_0/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+M1005 xor_0/nand_0/a_7_0# xor_0/m1_0_15# xor_0/nand_0/a_0_0# Gnd CMOSN w=5 l=2
++  ad=50 pd=40 as=25 ps=20
+M1006 c1_1/g xor_0/nand_0/A xor_0/nand_0/a_7_0# Gnd CMOSN w=5 l=2
++  ad=0 pd=0 as=0 ps=0
+M1007 c1_1/g xor_0/nand_0/A xor_0/nand_0/out xor_0/nand_0/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+M1008 c1_1/g xor_0/m1_75_n60# xor_0/nand_1/a_0_0# xor_0/nand_1/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+M1009 xor_0/nand_1/a_7_0# xor_0/m1_75_n60# xor_0/nand_1/a_0_0# Gnd CMOSN w=5 l=2
++  ad=50 pd=40 as=25 ps=20
+M1010 c1_1/g xor_0/nand_1/A xor_0/nand_1/a_7_0# Gnd CMOSN w=5 l=2
++  ad=0 pd=0 as=0 ps=0
+M1011 c1_1/g xor_0/nand_1/A xor_0/nand_2/A xor_0/nand_1/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+M1012 c1_1/g xor_0/nand_0/out xor_0/nand_2/a_0_0# xor_0/nand_2/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+M1013 xor_0/nand_2/a_7_0# xor_0/nand_0/out xor_0/nand_2/a_0_0# Gnd CMOSN w=5 l=2
++  ad=50 pd=40 as=25 ps=20
+M1014 c1_1/g xor_0/nand_2/A xor_0/nand_2/a_7_0# Gnd CMOSN w=5 l=2
++  ad=0 pd=0 as=0 ps=0
+M1015 c1_1/g xor_0/nand_2/A c1_0/g xor_0/nand_2/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+M1016 xor_1/nand_0/A xor_1/m1_3_n43# c1_1/g xor_1/weakinv_1/w_n6_20# CMOSP w=5 l=2
++  ad=25 pd=20 as=0 ps=0
+M1017 xor_1/nand_0/A xor_1/m1_3_n43# c1_1/g Gnd CMOSN w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1018 xor_1/m1_33_10# xor_1/m1_0_15# c1_1/g xor_1/weakinv_0/w_n6_20# CMOSP w=5 l=2
++  ad=25 pd=20 as=0 ps=0
+M1019 xor_1/m1_33_10# xor_1/m1_0_15# c1_1/g Gnd CMOSN w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1020 c1_1/g xor_1/m1_0_15# xor_1/nand_0/a_0_0# xor_1/nand_0/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+M1021 xor_1/nand_0/a_7_0# xor_1/m1_0_15# xor_1/nand_0/a_0_0# Gnd CMOSN w=5 l=2
++  ad=50 pd=40 as=25 ps=20
+M1022 c1_1/g xor_1/nand_0/A xor_1/nand_0/a_7_0# Gnd CMOSN w=5 l=2
++  ad=0 pd=0 as=0 ps=0
+M1023 c1_1/g xor_1/nand_0/A xor_1/nand_0/out xor_1/nand_0/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+M1024 c1_1/g xor_1/m1_75_n60# xor_1/nand_1/a_0_0# xor_1/nand_1/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+M1025 xor_1/nand_1/a_7_0# xor_1/m1_75_n60# xor_1/nand_1/a_0_0# Gnd CMOSN w=5 l=2
++  ad=50 pd=40 as=25 ps=20
+M1026 c1_1/g xor_1/nand_1/A xor_1/nand_1/a_7_0# Gnd CMOSN w=5 l=2
++  ad=0 pd=0 as=0 ps=0
+M1027 c1_1/g xor_1/nand_1/A xor_1/nand_2/A xor_1/nand_1/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+M1028 c1_1/g xor_1/nand_0/out xor_1/nand_2/a_0_0# xor_1/nand_2/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+M1029 xor_1/nand_2/a_7_0# xor_1/nand_0/out xor_1/nand_2/a_0_0# Gnd CMOSN w=5 l=2
++  ad=50 pd=40 as=25 ps=20
+M1030 c1_1/g xor_1/nand_2/A xor_1/nand_2/a_7_0# Gnd CMOSN w=5 l=2
++  ad=0 pd=0 as=0 ps=0
+M1031 c1_1/g xor_1/nand_2/A xor_1/nand_2/out xor_1/nand_2/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+M1032 xor_2/nand_0/A xor_2/m1_3_n43# c1_1/g xor_2/weakinv_1/w_n6_20# CMOSP w=5 l=2
++  ad=25 pd=20 as=0 ps=0
+M1033 xor_2/nand_0/A xor_2/m1_3_n43# c1_1/g Gnd CMOSN w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1034 xor_2/m1_33_10# xor_2/m1_0_15# c1_1/g xor_2/weakinv_0/w_n6_20# CMOSP w=5 l=2
++  ad=25 pd=20 as=0 ps=0
+M1035 xor_2/m1_33_10# xor_2/m1_0_15# c1_1/g Gnd CMOSN w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1036 c1_1/g xor_2/m1_0_15# xor_2/nand_0/a_0_0# xor_2/nand_0/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+M1037 xor_2/nand_0/a_7_0# xor_2/m1_0_15# xor_2/nand_0/a_0_0# Gnd CMOSN w=5 l=2
++  ad=50 pd=40 as=25 ps=20
+M1038 c1_1/g xor_2/nand_0/A xor_2/nand_0/a_7_0# Gnd CMOSN w=5 l=2
++  ad=0 pd=0 as=0 ps=0
+M1039 c1_1/g xor_2/nand_0/A xor_2/nand_0/out xor_2/nand_0/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+M1040 c1_1/g xor_2/m1_75_n60# xor_2/nand_1/a_0_0# xor_2/nand_1/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+M1041 xor_2/nand_1/a_7_0# xor_2/m1_75_n60# xor_2/nand_1/a_0_0# Gnd CMOSN w=5 l=2
++  ad=50 pd=40 as=25 ps=20
+M1042 c1_1/g xor_2/nand_1/A xor_2/nand_1/a_7_0# Gnd CMOSN w=5 l=2
++  ad=0 pd=0 as=0 ps=0
+M1043 c1_1/g xor_2/nand_1/A xor_2/nand_2/A xor_2/nand_1/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+M1044 c1_1/g xor_2/nand_0/out xor_2/nand_2/a_0_0# xor_2/nand_2/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+M1045 xor_2/nand_2/a_7_0# xor_2/nand_0/out xor_2/nand_2/a_0_0# Gnd CMOSN w=5 l=2
++  ad=50 pd=40 as=25 ps=20
+M1046 c1_1/g xor_2/nand_2/A xor_2/nand_2/a_7_0# Gnd CMOSN w=5 l=2
++  ad=0 pd=0 as=0 ps=0
+M1047 c1_1/g xor_2/nand_2/A xor_2/nand_2/out xor_2/nand_2/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+M1048 xor_3/nand_0/A xor_3/m1_3_n43# c1_1/g xor_3/weakinv_1/w_n6_20# CMOSP w=5 l=2
++  ad=25 pd=20 as=0 ps=0
+M1049 xor_3/nand_0/A xor_3/m1_3_n43# c1_1/g Gnd CMOSN w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1050 xor_3/m1_33_10# xor_3/m1_0_15# c1_1/g xor_3/weakinv_0/w_n6_20# CMOSP w=5 l=2
++  ad=25 pd=20 as=0 ps=0
+M1051 xor_3/m1_33_10# xor_3/m1_0_15# c1_1/g Gnd CMOSN w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1052 c1_1/g xor_3/m1_0_15# xor_3/nand_0/a_0_0# xor_3/nand_0/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+M1053 xor_3/nand_0/a_7_0# xor_3/m1_0_15# xor_3/nand_0/a_0_0# Gnd CMOSN w=5 l=2
++  ad=50 pd=40 as=25 ps=20
+M1054 c1_1/g xor_3/nand_0/A xor_3/nand_0/a_7_0# Gnd CMOSN w=5 l=2
++  ad=0 pd=0 as=0 ps=0
+M1055 c1_1/g xor_3/nand_0/A xor_3/nand_0/out xor_3/nand_0/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+M1056 c1_1/g xor_3/m1_75_n60# xor_3/nand_1/a_0_0# xor_3/nand_1/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+M1057 xor_3/nand_1/a_7_0# xor_3/m1_75_n60# xor_3/nand_1/a_0_0# Gnd CMOSN w=5 l=2
++  ad=50 pd=40 as=25 ps=20
+M1058 c1_1/g xor_3/nand_1/A xor_3/nand_1/a_7_0# Gnd CMOSN w=5 l=2
++  ad=0 pd=0 as=0 ps=0
+M1059 c1_1/g xor_3/nand_1/A xor_3/nand_2/A xor_3/nand_1/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+M1060 c1_1/g xor_3/nand_0/out xor_3/nand_2/a_0_0# xor_3/nand_2/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+M1061 xor_3/nand_2/a_7_0# xor_3/nand_0/out xor_3/nand_2/a_0_0# Gnd CMOSN w=5 l=2
++  ad=50 pd=40 as=25 ps=20
+M1062 c1_1/g xor_3/nand_2/A xor_3/nand_2/a_7_0# Gnd CMOSN w=5 l=2
++  ad=0 pd=0 as=0 ps=0
+M1063 c1_1/g xor_3/nand_2/A xor_3/nand_2/out xor_3/nand_2/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+M1064 xor_4/nand_0/A xor_4/m1_3_n43# c1_1/g xor_4/weakinv_1/w_n6_20# CMOSP w=5 l=2
++  ad=25 pd=20 as=0 ps=0
+M1065 xor_4/nand_0/A xor_4/m1_3_n43# c1_1/g Gnd CMOSN w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1066 xor_4/m1_33_10# xor_4/m1_0_15# c1_1/g xor_4/weakinv_0/w_n6_20# CMOSP w=5 l=2
++  ad=25 pd=20 as=0 ps=0
+M1067 xor_4/m1_33_10# xor_4/m1_0_15# c1_1/g Gnd CMOSN w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1068 c1_1/g xor_4/m1_0_15# xor_4/nand_0/a_0_0# xor_4/nand_0/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+M1069 xor_4/nand_0/a_7_0# xor_4/m1_0_15# xor_4/nand_0/a_0_0# Gnd CMOSN w=5 l=2
++  ad=50 pd=40 as=25 ps=20
+M1070 c1_1/g xor_4/nand_0/A xor_4/nand_0/a_7_0# Gnd CMOSN w=5 l=2
++  ad=0 pd=0 as=0 ps=0
+M1071 c1_1/g xor_4/nand_0/A xor_4/nand_0/out xor_4/nand_0/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+M1072 c1_1/g xor_4/m1_75_n60# xor_4/nand_1/a_0_0# xor_4/nand_1/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+M1073 xor_4/nand_1/a_7_0# xor_4/m1_75_n60# xor_4/nand_1/a_0_0# Gnd CMOSN w=5 l=2
++  ad=50 pd=40 as=25 ps=20
+M1074 c1_1/g xor_4/nand_1/A xor_4/nand_1/a_7_0# Gnd CMOSN w=5 l=2
++  ad=0 pd=0 as=0 ps=0
+M1075 c1_1/g xor_4/nand_1/A xor_4/nand_2/A xor_4/nand_1/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+M1076 c1_1/g xor_4/nand_0/out xor_4/nand_2/a_0_0# xor_4/nand_2/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+M1077 xor_4/nand_2/a_7_0# xor_4/nand_0/out xor_4/nand_2/a_0_0# Gnd CMOSN w=5 l=2
++  ad=50 pd=40 as=25 ps=20
+M1078 c1_1/g xor_4/nand_2/A xor_4/nand_2/a_7_0# Gnd CMOSN w=5 l=2
++  ad=0 pd=0 as=0 ps=0
+M1079 c1_1/g xor_4/nand_2/A xor_4/nand_2/out xor_4/nand_2/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+M1080 c1_1/p c1_0/c c1_1/g c1_0/inv_0/w_n6_20# CMOSP w=11 l=2
++  ad=55 pd=32 as=0 ps=0
+M1081 c1_1/p c1_0/c c1_1/g Gnd CMOSN w=5 l=2
++  ad=25 pd=20 as=0 ps=0
+M1082 c1_0/a_n15_1# m1_340_19# c1_0/a_n6_1# c1_0/w_n28_n9# CMOSP w=12 l=2
++  ad=180 pd=78 as=96 ps=40
+M1083 c1_0/a_n15_1# c1_0/g c1_1/g c1_0/w_n28_n9# CMOSP w=12 l=2
++  ad=0 pd=0 as=0 ps=0
+M1084 c1_1/g m1_340_19# c1_0/a_n6_n39# Gnd CMOSN w=5 l=2
++  ad=0 pd=0 as=40 ps=26
+M1085 c1_0/a_n6_n39# c1_0/p c1_0/c Gnd CMOSN w=5 l=2
++  ad=0 pd=0 as=35 ps=24
+M1086 c1_0/c c1_0/g c1_1/g Gnd CMOSN w=5 l=2
++  ad=0 pd=0 as=0 ps=0
+M1087 c1_0/a_n6_1# c1_0/p c1_0/a_n15_1# c1_0/w_n28_n9# CMOSP w=12 l=2
++  ad=0 pd=0 as=0 ps=0
+M1088 xor_5/nand_0/A xor_5/m1_3_n43# c1_1/g xor_5/weakinv_1/w_n6_20# CMOSP w=5 l=2
++  ad=25 pd=20 as=0 ps=0
+M1089 xor_5/nand_0/A xor_5/m1_3_n43# c1_1/g Gnd CMOSN w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1090 xor_5/m1_33_10# xor_5/m1_0_15# c1_1/g xor_5/weakinv_0/w_n6_20# CMOSP w=5 l=2
++  ad=25 pd=20 as=0 ps=0
+M1091 xor_5/m1_33_10# xor_5/m1_0_15# c1_1/g Gnd CMOSN w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1092 c1_1/g xor_5/m1_0_15# xor_5/nand_0/a_0_0# xor_5/nand_0/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+M1093 xor_5/nand_0/a_7_0# xor_5/m1_0_15# xor_5/nand_0/a_0_0# Gnd CMOSN w=5 l=2
++  ad=50 pd=40 as=25 ps=20
+M1094 c1_1/g xor_5/nand_0/A xor_5/nand_0/a_7_0# Gnd CMOSN w=5 l=2
++  ad=0 pd=0 as=0 ps=0
+M1095 c1_1/g xor_5/nand_0/A xor_5/nand_0/out xor_5/nand_0/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+M1096 c1_1/g xor_5/m1_75_n60# xor_5/nand_1/a_0_0# xor_5/nand_1/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+M1097 xor_5/nand_1/a_7_0# xor_5/m1_75_n60# xor_5/nand_1/a_0_0# Gnd CMOSN w=5 l=2
++  ad=50 pd=40 as=25 ps=20
+M1098 c1_1/g xor_5/nand_1/A xor_5/nand_1/a_7_0# Gnd CMOSN w=5 l=2
++  ad=0 pd=0 as=0 ps=0
+M1099 c1_1/g xor_5/nand_1/A xor_5/nand_2/A xor_5/nand_1/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+M1100 c1_1/g xor_5/nand_0/out xor_5/nand_2/a_0_0# xor_5/nand_2/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+M1101 xor_5/nand_2/a_7_0# xor_5/nand_0/out xor_5/nand_2/a_0_0# Gnd CMOSN w=5 l=2
++  ad=50 pd=40 as=25 ps=20
+M1102 c1_1/g xor_5/nand_2/A xor_5/nand_2/a_7_0# Gnd CMOSN w=5 l=2
++  ad=0 pd=0 as=0 ps=0
+M1103 c1_1/g xor_5/nand_2/A xor_5/nand_2/out xor_5/nand_2/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+M1104 c1_2/p c1_1/c c1_1/g c1_1/inv_0/w_n6_20# CMOSP w=11 l=2
++  ad=55 pd=32 as=0 ps=0
+M1105 c1_2/p c1_1/c c1_1/g Gnd CMOSN w=5 l=2
++  ad=25 pd=20 as=0 ps=0
+M1106 c1_1/a_n15_1# m1_360_n309# c1_1/a_n6_1# c1_1/w_n28_n9# CMOSP w=12 l=2
++  ad=180 pd=78 as=96 ps=40
+M1107 c1_1/a_n15_1# c1_1/g c1_1/g c1_1/w_n28_n9# CMOSP w=12 l=2
++  ad=0 pd=0 as=0 ps=0
+M1108 c1_1/g m1_360_n309# c1_1/a_n6_n39# Gnd CMOSN w=5 l=2
++  ad=0 pd=0 as=40 ps=26
+M1109 c1_1/a_n6_n39# c1_1/p c1_1/c Gnd CMOSN w=5 l=2
++  ad=0 pd=0 as=35 ps=24
+M1110 c1_1/c c1_1/g c1_1/g Gnd CMOSN w=5 l=2
++  ad=0 pd=0 as=0 ps=0
+M1111 c1_1/a_n6_1# c1_1/p c1_1/a_n15_1# c1_1/w_n28_n9# CMOSP w=12 l=2
++  ad=0 pd=0 as=0 ps=0
+M1112 xor_6/nand_0/A xor_6/m1_3_n43# c1_1/g xor_6/weakinv_1/w_n6_20# CMOSP w=5 l=2
++  ad=25 pd=20 as=0 ps=0
+M1113 xor_6/nand_0/A xor_6/m1_3_n43# c1_1/g Gnd CMOSN w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1114 xor_6/m1_33_10# xor_6/m1_0_15# c1_1/g xor_6/weakinv_0/w_n6_20# CMOSP w=5 l=2
++  ad=25 pd=20 as=0 ps=0
+M1115 xor_6/m1_33_10# xor_6/m1_0_15# c1_1/g Gnd CMOSN w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1116 c1_1/g xor_6/m1_0_15# xor_6/nand_0/a_0_0# xor_6/nand_0/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+M1117 xor_6/nand_0/a_7_0# xor_6/m1_0_15# xor_6/nand_0/a_0_0# Gnd CMOSN w=5 l=2
++  ad=50 pd=40 as=25 ps=20
+M1118 c1_1/g xor_6/nand_0/A xor_6/nand_0/a_7_0# Gnd CMOSN w=5 l=2
++  ad=0 pd=0 as=0 ps=0
+M1119 c1_1/g xor_6/nand_0/A xor_6/nand_0/out xor_6/nand_0/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+M1120 c1_1/g xor_6/m1_75_n60# xor_6/nand_1/a_0_0# xor_6/nand_1/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+M1121 xor_6/nand_1/a_7_0# xor_6/m1_75_n60# xor_6/nand_1/a_0_0# Gnd CMOSN w=5 l=2
++  ad=50 pd=40 as=25 ps=20
+M1122 c1_1/g xor_6/nand_1/A xor_6/nand_1/a_7_0# Gnd CMOSN w=5 l=2
++  ad=0 pd=0 as=0 ps=0
+M1123 c1_1/g xor_6/nand_1/A xor_6/nand_2/A xor_6/nand_1/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+M1124 c1_1/g xor_6/nand_0/out xor_6/nand_2/a_0_0# xor_6/nand_2/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+M1125 xor_6/nand_2/a_7_0# xor_6/nand_0/out xor_6/nand_2/a_0_0# Gnd CMOSN w=5 l=2
++  ad=50 pd=40 as=25 ps=20
+M1126 c1_1/g xor_6/nand_2/A xor_6/nand_2/a_7_0# Gnd CMOSN w=5 l=2
++  ad=0 pd=0 as=0 ps=0
+M1127 c1_1/g xor_6/nand_2/A xor_6/nand_2/out xor_6/nand_2/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+M1128 c1_3/p c1_2/c c1_1/g c1_2/inv_0/w_n6_20# CMOSP w=11 l=2
++  ad=55 pd=32 as=0 ps=0
+M1129 c1_3/p c1_2/c c1_1/g Gnd CMOSN w=5 l=2
++  ad=25 pd=20 as=0 ps=0
+M1130 c1_2/a_n15_1# m1_344_n636# c1_2/a_n6_1# c1_2/w_n28_n9# CMOSP w=12 l=2
++  ad=180 pd=78 as=96 ps=40
+M1131 c1_2/a_n15_1# c1_2/g c1_1/g c1_2/w_n28_n9# CMOSP w=12 l=2
++  ad=0 pd=0 as=0 ps=0
+M1132 c1_1/g m1_344_n636# c1_2/a_n6_n39# Gnd CMOSN w=5 l=2
++  ad=0 pd=0 as=40 ps=26
+M1133 c1_2/a_n6_n39# c1_2/p c1_2/c Gnd CMOSN w=5 l=2
++  ad=0 pd=0 as=35 ps=24
+M1134 c1_2/c c1_2/g c1_1/g Gnd CMOSN w=5 l=2
++  ad=0 pd=0 as=0 ps=0
+M1135 c1_2/a_n6_1# c1_2/p c1_2/a_n15_1# c1_2/w_n28_n9# CMOSP w=12 l=2
++  ad=0 pd=0 as=0 ps=0
+M1136 xor_7/B c1_3/c c1_1/g c1_3/inv_0/w_n6_20# CMOSP w=11 l=2
++  ad=55 pd=32 as=0 ps=0
+M1137 xor_7/B c1_3/c c1_1/g Gnd CMOSN w=5 l=2
++  ad=25 pd=20 as=0 ps=0
+M1138 c1_3/a_n15_1# m1_367_n980# c1_3/a_n6_1# c1_3/w_n28_n9# CMOSP w=12 l=2
++  ad=180 pd=78 as=96 ps=40
+M1139 c1_3/a_n15_1# c1_3/g c1_1/g c1_3/w_n28_n9# CMOSP w=12 l=2
++  ad=0 pd=0 as=0 ps=0
+M1140 c1_1/g m1_367_n980# c1_3/a_n6_n39# Gnd CMOSN w=5 l=2
++  ad=0 pd=0 as=40 ps=26
+M1141 c1_3/a_n6_n39# c1_3/p c1_3/c Gnd CMOSN w=5 l=2
++  ad=0 pd=0 as=35 ps=24
+M1142 c1_3/c c1_3/g c1_1/g Gnd CMOSN w=5 l=2
++  ad=0 pd=0 as=0 ps=0
+M1143 c1_3/a_n6_1# c1_3/p c1_3/a_n15_1# c1_3/w_n28_n9# CMOSP w=12 l=2
++  ad=0 pd=0 as=0 ps=0
+M1144 xor_7/nand_0/A xor_7/m1_3_n43# c1_1/g xor_7/weakinv_1/w_n6_20# CMOSP w=5 l=2
++  ad=25 pd=20 as=0 ps=0
+M1145 xor_7/nand_0/A xor_7/m1_3_n43# c1_1/g Gnd CMOSN w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1146 xor_7/m1_33_10# xor_7/m1_0_15# c1_1/g xor_7/weakinv_0/w_n6_20# CMOSP w=5 l=2
++  ad=25 pd=20 as=0 ps=0
+M1147 xor_7/m1_33_10# xor_7/m1_0_15# c1_1/g Gnd CMOSN w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1148 c1_1/g xor_7/m1_0_15# xor_7/nand_0/a_0_0# xor_7/nand_0/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+M1149 xor_7/nand_0/a_7_0# xor_7/m1_0_15# xor_7/nand_0/a_0_0# Gnd CMOSN w=5 l=2
++  ad=50 pd=40 as=25 ps=20
+M1150 c1_1/g xor_7/nand_0/A xor_7/nand_0/a_7_0# Gnd CMOSN w=5 l=2
++  ad=0 pd=0 as=0 ps=0
+M1151 c1_1/g xor_7/nand_0/A xor_7/nand_0/out xor_7/nand_0/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+M1152 c1_1/g xor_7/m1_75_n60# xor_7/nand_1/a_0_0# xor_7/nand_1/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+M1153 xor_7/nand_1/a_7_0# xor_7/m1_75_n60# xor_7/nand_1/a_0_0# Gnd CMOSN w=5 l=2
++  ad=50 pd=40 as=25 ps=20
+M1154 c1_1/g xor_7/nand_1/A xor_7/nand_1/a_7_0# Gnd CMOSN w=5 l=2
++  ad=0 pd=0 as=0 ps=0
+M1155 c1_1/g xor_7/nand_1/A xor_7/nand_2/A xor_7/nand_1/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+M1156 c1_1/g xor_7/nand_0/out xor_7/nand_2/a_0_0# xor_7/nand_2/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+M1157 xor_7/nand_2/a_7_0# xor_7/nand_0/out xor_7/nand_2/a_0_0# Gnd CMOSN w=5 l=2
++  ad=50 pd=40 as=25 ps=20
+M1158 c1_1/g xor_7/nand_2/A xor_7/nand_2/a_7_0# Gnd CMOSN w=5 l=2
++  ad=0 pd=0 as=0 ps=0
+M1159 c1_1/g xor_7/nand_2/A xor_7/nand_2/out xor_7/nand_2/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+M1160 m1_125_n87# and_0/nand_0/out and_0/nand_0/vdd and_0/weakinv_0/w_n6_20# CMOSP w=5 l=2
++  ad=25 pd=20 as=100 ps=80
+M1161 m1_125_n87# and_0/nand_0/out c1_1/g Gnd CMOSN w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1162 and_0/nand_0/vdd c1_1/g and_0/nand_0/vdd and_0/nand_0/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=0 ps=0
+M1163 and_0/nand_0/a_7_0# c1_1/g and_0/nand_0/vdd Gnd CMOSN w=5 l=2
++  ad=50 pd=40 as=25 ps=20
+M1164 c1_1/g and_0/nand_0/A and_0/nand_0/a_7_0# Gnd CMOSN w=5 l=2
++  ad=0 pd=0 as=0 ps=0
+M1165 and_0/nand_0/vdd and_0/nand_0/A and_0/nand_0/out and_0/nand_0/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+M1166 m1_153_n393# and_1/nand_0/out and_1/nand_0/vdd and_1/weakinv_0/w_n6_20# CMOSP w=5 l=2
++  ad=25 pd=20 as=75 ps=60
+M1167 m1_153_n393# and_1/nand_0/out c1_1/g Gnd CMOSN w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1168 and_1/nand_0/vdd m1_n51_n405# and_1/nand_0/a_0_0# and_1/nand_0/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+M1169 and_1/nand_0/a_7_0# m1_n51_n405# and_1/nand_0/a_0_0# Gnd CMOSN w=5 l=2
++  ad=50 pd=40 as=25 ps=20
+M1170 c1_1/g and_1/nand_0/A and_1/nand_0/a_7_0# Gnd CMOSN w=5 l=2
++  ad=0 pd=0 as=0 ps=0
+M1171 and_1/nand_0/vdd and_1/nand_0/A and_1/nand_0/out and_1/nand_0/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+M1172 c1_2/g and_2/nand_0/out and_2/nand_0/vdd and_2/weakinv_0/w_n6_20# CMOSP w=5 l=2
++  ad=25 pd=20 as=75 ps=60
+M1173 c1_2/g and_2/nand_0/out c1_1/g Gnd CMOSN w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1174 and_2/nand_0/vdd m1_n95_n694# and_2/nand_0/a_0_0# and_2/nand_0/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+M1175 and_2/nand_0/a_7_0# m1_n95_n694# and_2/nand_0/a_0_0# Gnd CMOSN w=5 l=2
++  ad=50 pd=40 as=25 ps=20
+M1176 c1_1/g xor_2/B and_2/nand_0/a_7_0# Gnd CMOSN w=5 l=2
++  ad=0 pd=0 as=0 ps=0
+M1177 and_2/nand_0/vdd xor_2/B and_2/nand_0/out and_2/nand_0/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+M1178 c1_3/g and_3/nand_0/out and_3/nand_0/vdd and_3/weakinv_0/w_n6_20# CMOSP w=5 l=2
++  ad=25 pd=20 as=75 ps=60
+M1179 c1_3/g and_3/nand_0/out c1_1/g Gnd CMOSN w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1180 and_3/nand_0/vdd m1_n99_n1077# and_3/nand_0/a_0_0# and_3/nand_0/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+M1181 and_3/nand_0/a_7_0# m1_n99_n1077# and_3/nand_0/a_0_0# Gnd CMOSN w=5 l=2
++  ad=50 pd=40 as=25 ps=20
+M1182 c1_1/g xor_3/B and_3/nand_0/a_7_0# Gnd CMOSN w=5 l=2
++  ad=0 pd=0 as=0 ps=0
+M1183 and_3/nand_0/vdd xor_3/B and_3/nand_0/out and_3/nand_0/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+
+C0 c1_1/g xor_0/m3_33_n10# 0.11fF
+C1 xor_0/m1_0_15# xor_0/nand_0/w_n6_17# 0.16fF
+C2 xor_4/m1_3_n43# xor_4/weakinv_1/w_n6_20# 0.12fF
+C3 and_0/nand_0/A and_0/nand_0/vdd 0.23fF
+C4 c1_0/c c1_1/g 0.16fF
+C5 m1_n51_n405# and_1/nand_0/a_0_0# 0.16fF
+C6 xor_4/m3_n18_15# c1_0/p 0.06fF
+C7 xor_2/m1_33_10# xor_2/m3_33_n10# 0.06fF
+C8 xor_5/weakinv_1/w_n6_20# c1_1/g 0.06fF
+C9 xor_0/weakinv_1/w_n6_20# xor_0/m1_3_n43# 0.12fF
+C10 c1_1/g xor_3/nand_2/a_7_0# 0.26fF
+C11 and_2/weakinv_0/w_n6_20# and_2/nand_0/out 0.10fF
+C12 c1_1/g and_0/nand_0/a_7_0# 0.29fF
+C13 xor_3/m3_3_n44# xor_3/m1_75_n60# 0.04fF
+C14 xor_7/nand_0/out xor_7/nand_2/a_7_0# 0.04fF
+C15 c1_1/g xor_0/nand_2/A 0.43fF
+C16 xor_0/nand_1/a_7_0# xor_0/nand_1/a_0_0# 0.05fF
+C17 c1_1/g xor_1/nand_0/out 0.19fF
+C18 c1_1/g xor_1/nand_2/A 0.43fF
+C19 xor_6/m3_3_n44# xor_6/m1_75_n60# 0.04fF
+C20 and_1/nand_0/A m3_n261_n362# 0.21fF
+C21 c1_1/g and_2/nand_0/a_0_0# 0.03fF
+C22 xor_2/m1_75_n60# xor_2/nand_1/A 0.03fF
+C23 c1_2/p m1_344_n636# 0.02fF
+C24 xor_6/nand_0/A xor_6/m1_3_n43# 0.05fF
+C25 xor_5/m1_3_n43# xor_5/m3_3_n44# 0.07fF
+C26 xor_6/m1_75_n60# xor_6/nand_1/a_7_0# 0.04fF
+C27 xor_6/nand_1/A xor_6/nand_2/A 0.18fF
+C28 xor_6/nand_0/A xor_6/m3_33_n10# 0.07fF
+C29 xor_7/weakinv_0/w_n6_20# xor_7/m1_33_10# 0.05fF
+C30 xor_5/nand_0/out xor_5/nand_2/out 0.01fF
+C31 and_3/nand_0/w_n6_17# and_3/nand_0/vdd 0.11fF
+C32 c1_3/g and_3/nand_0/out 0.05fF
+C33 xor_4/nand_0/out xor_4/nand_2/A 0.03fF
+C34 c1_1/g and_0/nand_0/w_n6_17# 0.13fF
+C35 c1_1/w_n28_n9# c1_1/p 0.09fF
+C36 xor_4/nand_1/a_7_0# c1_1/g 0.26fF
+C37 xor_0/m3_33_n10# xor_0/m1_33_10# 0.06fF
+C38 xor_7/m1_3_n43# xor_7/m3_3_n44# 0.07fF
+C39 c1_1/g xor_6/nand_1/A 0.02fF
+C40 c1_1/g xor_7/weakinv_0/w_n6_20# 0.06fF
+C41 c1_2/p xor_5/m3_n28_n43# 0.06fF
+C42 xor_5/nand_2/out c1_1/g 0.19fF
+C43 c1_1/g and_0/nand_0/vdd 0.22fF
+C44 xor_3/m3_n28_n43# xor_3/B 0.06fF
+C45 xor_1/m3_3_n44# xor_1/weakinv_1/w_n6_20# 0.00fF
+C46 c1_2/p c1_1/g 1.14fF
+C47 c1_1/g xor_0/nand_2/a_7_0# 0.26fF
+C48 xor_4/nand_0/out xor_4/nand_2/a_0_0# 0.14fF
+C49 xor_0/m1_0_15# xor_0/nand_0/out 0.01fF
+C50 xor_2/nand_0/w_n6_17# xor_2/m1_0_15# 0.16fF
+C51 c1_1/g xor_4/weakinv_1/w_n6_20# 0.06fF
+C52 xor_6/m1_33_10# xor_6/m3_33_n10# 0.06fF
+C53 xor_3/weakinv_0/w_n6_20# xor_3/m1_33_10# 0.05fF
+C54 c1_2/a_n6_1# c1_2/c 0.04fF
+C55 c1_1/g xor_2/m1_0_15# 0.10fF
+C56 c1_1/g xor_5/m3_n18_15# 0.07fF
+C57 xor_4/m1_3_n43# xor_4/m3_3_n44# 0.07fF
+C58 c1_1/g xor_3/nand_2/w_n6_17# 0.11fF
+C59 xor_7/nand_2/A xor_7/nand_2/out 0.17fF
+C60 xor_6/m1_33_10# xor_6/weakinv_0/w_n6_20# 0.05fF
+C61 c1_1/g m1_n99_n1077# 0.07fF
+C62 xor_1/m3_3_n44# xor_1/m1_3_n43# 0.07fF
+C63 xor_7/m1_0_15# xor_7/nand_0/A 0.02fF
+C64 c1_0/g xor_0/nand_2/A 0.17fF
+C65 xor_2/nand_0/out xor_2/m1_0_15# 0.01fF
+C66 and_1/nand_0/w_n6_17# and_1/nand_0/A 0.49fF
+C67 c1_1/g xor_3/nand_0/A 0.37fF
+C68 xor_6/nand_2/a_0_0# xor_6/nand_2/a_7_0# 0.05fF
+C69 xor_3/nand_1/a_7_0# xor_3/nand_1/a_0_0# 0.05fF
+C70 xor_1/m3_33_n10# xor_1/nand_0/A 0.07fF
+C71 xor_0/nand_2/A xor_0/nand_2/w_n6_17# 0.10fF
+C72 xor_3/B and_3/nand_0/a_0_0# 0.07fF
+C73 xor_1/nand_1/A xor_1/nand_1/w_n6_17# 0.13fF
+C74 c1_1/g xor_0/nand_0/A 0.37fF
+C75 c1_1/g xor_4/nand_0/a_7_0# 0.26fF
+C76 xor_4/nand_0/a_0_0# xor_4/m1_0_15# 0.14fF
+C77 xor_0/nand_2/a_7_0# xor_0/nand_2/a_0_0# 0.05fF
+C78 and_1/weakinv_0/w_n6_20# and_1/nand_0/vdd 0.06fF
+C79 xor_2/m1_33_10# xor_2/weakinv_0/w_n6_20# 0.05fF
+C80 xor_5/nand_1/a_0_0# c1_1/g 0.10fF
+C81 xor_0/m1_0_15# xor_0/m3_n18_15# 0.08fF
+C82 xor_6/m1_0_15# xor_6/nand_0/a_7_0# 0.03fF
+C83 xor_3/nand_2/out xor_3/nand_0/out 0.01fF
+C84 c1_1/p m3_259_n325# 0.25fF
+C85 xor_5/nand_2/A xor_5/m3_33_n10# 0.05fF
+C86 xor_3/m3_n18_15# m1_n99_n1077# 0.06fF
+C87 c1_1/g and_1/nand_0/a_0_0# 0.02fF
+C88 c1_1/g xor_7/nand_2/A 0.43fF
+C89 xor_4/nand_0/A xor_4/weakinv_1/w_n6_20# 0.05fF
+C90 xor_1/m3_n18_15# xor_1/m1_0_15# 0.08fF
+C91 m1_344_n636# c1_2/w_n28_n9# 0.09fF
+C92 xor_7/nand_0/w_n6_17# xor_7/nand_0/out 0.10fF
+C93 m1_n95_n694# and_2/nand_0/a_7_0# 0.04fF
+C94 xor_2/B and_2/nand_0/out 0.49fF
+C95 and_2/nand_0/a_0_0# and_2/nand_0/vdd 0.08fF
+C96 xor_0/nand_1/w_n6_17# xor_0/nand_1/A 0.13fF
+C97 xor_4/nand_1/w_n6_17# xor_4/m1_75_n60# 0.13fF
+C98 xor_1/m3_3_n44# xor_1/nand_1/w_n6_17# 0.00fF
+C99 xor_5/nand_1/w_n6_17# xor_5/nand_1/A 0.13fF
+C100 xor_3/nand_0/A xor_3/nand_0/w_n6_17# 0.13fF
+C101 c1_1/g xor_1/m3_33_n10# 0.11fF
+C102 xor_1/nand_0/a_0_0# xor_1/m1_0_15# 0.14fF
+C103 xor_3/nand_1/A xor_3/m1_75_n60# 0.03fF
+C104 xor_3/nand_1/a_0_0# xor_3/nand_1/w_n6_17# 0.05fF
+C105 xor_3/m1_0_15# xor_3/m1_33_10# 0.16fF
+C106 xor_6/nand_0/a_0_0# xor_6/nand_0/a_7_0# 0.05fF
+C107 xor_5/nand_1/a_0_0# xor_5/nand_1/a_7_0# 0.05fF
+C108 xor_1/nand_1/A xor_1/nand_2/A 0.18fF
+C109 c1_1/g xor_2/nand_2/A 0.43fF
+C110 m1_367_n980# c1_3/a_n15_1# 0.08fF
+C111 c1_0/c c1_0/p 0.08fF
+C112 xor_7/m1_75_n60# xor_7/nand_2/A 0.02fF
+C113 xor_0/m3_33_n10# xor_0/nand_1/A 0.07fF
+C114 xor_2/nand_2/out m3_274_n646# 0.18fF
+C115 xor_5/m3_n18_15# xor_5/m1_0_15# 0.08fF
+C116 xor_2/nand_2/A xor_2/nand_0/out 0.03fF
+C117 and_0/nand_0/A xor_0/B 0.10fF
+C118 xor_5/weakinv_1/w_n6_20# xor_5/m1_3_n43# 0.12fF
+C119 c1_0/w_n28_n9# c1_0/a_n6_1# 0.00fF
+C120 and_1/nand_0/a_0_0# and_1/nand_0/a_7_0# 0.05fF
+C121 and_1/nand_0/vdd and_1/nand_0/out 0.19fF
+C122 c1_1/g xor_4/m3_3_n44# 0.11fF
+C123 c1_1/g c1_2/w_n28_n9# 0.14fF
+C124 xor_3/m1_0_15# xor_3/nand_0/a_0_0# 0.14fF
+C125 xor_6/m1_0_15# xor_6/nand_0/out 0.01fF
+C126 c1_1/g xor_0/weakinv_1/w_n6_20# 0.06fF
+C127 xor_7/nand_2/w_n6_17# xor_7/nand_2/out 0.10fF
+C128 c1_1/g xor_7/nand_0/a_0_0# 0.10fF
+C129 c1_1/g xor_4/nand_0/w_n6_17# 0.11fF
+C130 c1_1/g c1_3/a_n6_1# 0.03fF
+C131 xor_0/nand_1/a_7_0# xor_0/m1_75_n60# 0.04fF
+C132 xor_0/nand_2/A xor_0/nand_1/A 0.18fF
+C133 c1_1/g c1_2/inv_0/w_n6_20# 0.06fF
+C134 c1_1/g m1_n95_n694# 0.07fF
+C135 c1_0/c m3_292_7# 0.06fF
+C136 xor_2/nand_1/w_n6_17# xor_2/m1_75_n60# 0.13fF
+C137 c1_0/c c1_0/a_n15_1# 0.09fF
+C138 xor_6/nand_1/w_n6_17# xor_6/nand_2/A 0.10fF
+C139 xor_1/m1_33_10# xor_1/m1_0_15# 0.16fF
+C140 c1_2/p xor_6/m3_n18_15# 0.06fF
+C141 c1_1/g xor_1/nand_2/out 0.19fF
+C142 xor_7/weakinv_0/w_n6_20# xor_7/m1_0_15# 0.23fF
+C143 xor_5/nand_0/out xor_5/nand_2/a_0_0# 0.14fF
+C144 and_3/nand_0/w_n6_17# xor_3/B 0.46fF
+C145 c1_1/g xor_7/nand_2/w_n6_17# 0.11fF
+C146 xor_2/nand_2/A xor_2/nand_1/A 0.18fF
+C147 xor_5/m1_33_10# c1_1/g 0.20fF
+C148 xor_0/nand_2/A xor_0/nand_0/out 0.03fF
+C149 c1_1/c c1_1/a_n6_1# 0.04fF
+C150 xor_7/B xor_7/m3_n28_n43# 0.06fF
+C151 c1_1/g xor_6/nand_1/w_n6_17# 0.11fF
+C152 xor_4/nand_0/A xor_4/nand_0/w_n6_17# 0.13fF
+C153 c1_1/g m3_n267_n1034# 0.21fF
+C154 c1_1/g c1_3/w_n28_n9# 0.11fF
+C155 xor_5/nand_2/a_0_0# c1_1/g 0.10fF
+C156 c1_1/g xor_7/weakinv_1/w_n6_20# 0.06fF
+C157 xor_0/nand_0/A xor_0/nand_0/w_n6_17# 0.13fF
+C158 and_3/nand_0/vdd m3_n267_n1034# 0.11fF
+C159 xor_6/nand_0/w_n6_17# c1_1/g 0.11fF
+C160 c1_1/p m1_360_n309# 0.02fF
+C161 c1_1/a_n15_1# c1_1/c 0.09fF
+C162 and_2/nand_0/w_n6_17# m3_n280_n666# 0.00fF
+C163 c1_1/g xor_0/B 0.01fF
+C164 c1_1/g xor_7/m3_n28_n43# 0.09fF
+C165 xor_1/m1_75_n60# xor_1/nand_1/w_n6_17# 0.13fF
+C166 xor_7/nand_0/A xor_7/nand_0/out 0.18fF
+C167 xor_3/nand_0/A xor_3/m3_33_n10# 0.07fF
+C168 and_2/nand_0/w_n6_17# and_2/nand_0/vdd 0.16fF
+C169 c1_2/g and_2/nand_0/out 0.05fF
+C170 c1_1/c c1_1/g 0.16fF
+C171 c1_0/w_n28_n9# c1_1/g 0.08fF
+C172 xor_4/nand_2/A xor_4/m1_75_n60# 0.02fF
+C173 c1_1/g xor_0/m1_3_n43# 0.06fF
+C174 xor_4/nand_2/a_0_0# xor_4/nand_2/a_7_0# 0.05fF
+C175 c1_2/a_n6_1# c1_2/a_n15_1# 0.21fF
+C176 xor_0/m1_75_n60# xor_0/nand_1/A 0.03fF
+C177 c1_1/g xor_6/weakinv_1/w_n6_20# 0.06fF
+C178 xor_2/nand_2/a_7_0# xor_2/nand_2/a_0_0# 0.05fF
+C179 xor_1/nand_0/a_7_0# xor_1/nand_0/a_0_0# 0.05fF
+C180 c1_1/g xor_2/m3_n28_n43# 0.09fF
+C181 xor_3/nand_1/a_7_0# xor_3/m1_75_n60# 0.04fF
+C182 c1_1/g xor_2/nand_2/a_0_0# 0.10fF
+C183 c1_1/g and_3/nand_0/a_7_0# 0.26fF
+C184 xor_6/nand_0/out xor_6/nand_2/a_7_0# 0.04fF
+C185 m1_n99_n1077# xor_3/B 0.04fF
+C186 xor_2/m1_0_15# xor_2/m3_n18_15# 0.08fF
+C187 xor_7/nand_0/a_0_0# xor_7/nand_0/a_7_0# 0.05fF
+C188 xor_2/nand_0/out xor_2/nand_2/a_0_0# 0.14fF
+C189 c1_1/g xor_2/nand_0/a_7_0# 0.26fF
+C190 xor_1/nand_1/A xor_1/m3_33_n10# 0.07fF
+C191 c1_1/p c1_0/inv_0/w_n6_20# 0.04fF
+C192 xor_0/nand_2/a_7_0# xor_0/nand_0/out 0.04fF
+C193 xor_7/nand_1/A xor_7/m3_33_n10# 0.07fF
+C194 xor_7/nand_1/w_n6_17# xor_7/m3_3_n44# 0.00fF
+C195 c1_3/a_n6_1# c1_3/c 0.04fF
+C196 xor_1/nand_2/w_n6_17# xor_1/nand_0/out 0.10fF
+C197 xor_1/nand_2/A xor_1/nand_2/w_n6_17# 0.10fF
+C198 xor_6/m1_0_15# xor_6/nand_0/a_0_0# 0.14fF
+C199 c1_1/g xor_7/nand_1/a_0_0# 0.10fF
+C200 xor_1/m1_75_n60# xor_1/nand_2/A 0.02fF
+C201 c1_1/g m1_n51_n405# 0.07fF
+C202 xor_5/m1_33_10# xor_5/m1_0_15# 0.16fF
+C203 xor_0/B xor_0/m3_n28_n43# 0.06fF
+C204 m1_n95_n694# m3_n280_n666# 0.12fF
+C205 xor_0/m1_3_n43# xor_0/m3_n28_n43# 0.08fF
+C206 xor_4/nand_1/A xor_4/m3_33_n10# 0.07fF
+C207 xor_2/B and_2/nand_0/a_0_0# 0.09fF
+C208 xor_4/nand_0/a_0_0# xor_4/nand_0/a_7_0# 0.05fF
+C209 xor_3/nand_1/w_n6_17# xor_3/m1_75_n60# 0.13fF
+C210 xor_0/nand_0/A xor_0/nand_0/out 0.18fF
+C211 xor_2/m1_0_15# xor_2/nand_0/A 0.02fF
+C212 xor_6/nand_2/A xor_6/nand_2/w_n6_17# 0.10fF
+C213 xor_5/m1_75_n60# xor_5/nand_1/a_7_0# 0.04fF
+C214 xor_5/nand_1/A xor_5/nand_2/A 0.18fF
+C215 xor_3/nand_0/out xor_3/nand_2/a_0_0# 0.14fF
+C216 xor_2/m1_75_n60# xor_2/m3_3_n44# 0.04fF
+C217 c1_0/c c1_1/p 0.05fF
+C218 xor_3/nand_2/A xor_3/nand_0/out 0.03fF
+C219 xor_7/m1_0_15# xor_7/nand_0/a_0_0# 0.14fF
+C220 c1_1/g xor_2/nand_1/a_0_0# 0.10fF
+C221 m1_367_n980# c1_3/p 0.02fF
+C222 c1_2/p m3_274_n646# 0.03fF
+C223 xor_7/m1_75_n60# xor_7/nand_1/a_0_0# 0.04fF
+C224 c1_0/w_n28_n9# c1_0/g 0.09fF
+C225 c1_3/c c1_3/w_n28_n9# 0.09fF
+C226 xor_1/nand_1/a_0_0# xor_1/nand_1/w_n6_17# 0.05fF
+C227 xor_0/m1_0_15# xor_0/nand_0/a_0_0# 0.14fF
+C228 xor_4/m1_3_n43# c1_1/g 0.06fF
+C229 xor_2/m1_33_10# xor_2/m1_0_15# 0.16fF
+C230 m1_n51_n405# and_1/nand_0/a_7_0# 0.04fF
+C231 and_1/nand_0/A and_1/nand_0/out 0.34fF
+C232 and_1/nand_0/a_0_0# and_1/nand_0/vdd 0.08fF
+C233 c1_1/g xor_6/nand_2/w_n6_17# 0.11fF
+C234 c1_1/g xor_4/m3_33_n10# 0.11fF
+C235 xor_3/weakinv_0/w_n6_20# xor_3/m1_0_15# 0.23fF
+C236 xor_1/nand_0/a_7_0# xor_1/m1_0_15# 0.03fF
+C237 xor_2/nand_1/a_0_0# xor_2/nand_1/a_7_0# 0.05fF
+C238 c1_1/g m1_153_n393# 0.23fF
+C239 xor_7/nand_2/w_n6_17# xor_7/nand_2/a_0_0# 0.05fF
+C240 xor_6/m1_3_n43# xor_6/m3_3_n44# 0.07fF
+C241 c1_1/g c1_0/a_n6_1# 0.03fF
+C242 xor_3/nand_2/w_n6_17# xor_3/nand_2/out 0.10fF
+C243 c1_1/g and_0/nand_0/A 0.32fF
+C244 c1_2/p c1_2/c 0.08fF
+C245 xor_4/m3_33_n10# xor_4/m1_33_10# 0.06fF
+C246 xor_1/nand_0/a_0_0# xor_1/nand_0/w_n6_17# 0.05fF
+C247 and_0/nand_0/w_n6_17# and_0/nand_0/out 0.10fF
+C248 c1_1/g and_2/nand_0/a_7_0# 0.26fF
+C249 xor_0/nand_0/a_0_0# xor_0/nand_0/a_7_0# 0.05fF
+C250 xor_6/m1_75_n60# xor_6/nand_1/A 0.03fF
+C251 xor_6/nand_1/w_n6_17# xor_6/nand_1/a_0_0# 0.05fF
+C252 c1_1/g xor_4/weakinv_0/w_n6_20# 0.06fF
+C253 xor_4/m3_3_n44# xor_4/nand_1/w_n6_17# 0.00fF
+C254 xor_5/weakinv_1/w_n6_20# xor_5/nand_0/A 0.05fF
+C255 c1_1/g xor_1/nand_2/a_0_0# 0.10fF
+C256 and_0/nand_0/out and_0/weakinv_0/w_n6_20# 0.10fF
+C257 xor_5/m1_33_10# xor_5/weakinv_0/w_n6_20# 0.05fF
+C258 xor_2/m3_n18_15# m1_n95_n694# 0.06fF
+C259 xor_4/nand_0/w_n6_17# xor_4/nand_0/a_0_0# 0.05fF
+C260 c1_1/g xor_1/nand_0/A 0.37fF
+C261 xor_2/nand_2/A xor_2/nand_1/w_n6_17# 0.10fF
+C262 and_0/nand_0/out and_0/nand_0/vdd 0.19fF
+C263 xor_5/nand_2/a_0_0# xor_5/nand_2/a_7_0# 0.05fF
+C264 xor_4/m1_3_n43# xor_4/nand_0/A 0.05fF
+C265 xor_4/nand_1/A c1_1/g 0.02fF
+C266 xor_4/m1_33_10# xor_4/weakinv_0/w_n6_20# 0.05fF
+C267 c1_1/g xor_7/nand_2/out 0.19fF
+C268 c1_1/g xor_6/m3_n28_n43# 0.09fF
+C269 xor_4/nand_0/A xor_4/m3_33_n10# 0.07fF
+C270 c1_1/a_n15_1# c1_1/a_n6_1# 0.21fF
+C271 xor_5/m1_33_10# xor_5/m3_33_n10# 0.06fF
+C272 c1_1/g c1_1/a_n6_1# 0.03fF
+C273 xor_6/nand_0/w_n6_17# xor_6/nand_0/A 0.13fF
+C274 xor_6/m1_0_15# xor_6/weakinv_0/w_n6_20# 0.23fF
+C275 c1_1/w_n28_n9# m1_360_n309# 0.09fF
+C276 xor_5/nand_0/out c1_1/g 0.19fF
+C277 c1_1/g xor_6/nand_2/A 0.43fF
+C278 c1_1/g xor_7/m1_33_10# 0.20fF
+C279 c1_1/g xor_7/B 0.25fF
+C280 c1_1/g xor_3/m3_3_n44# 0.11fF
+C281 xor_5/nand_1/w_n6_17# xor_5/m3_3_n44# 0.00fF
+C282 xor_3/B m3_n267_n1034# 0.12fF
+C283 c1_1/g xor_5/m3_n28_n43# 0.09fF
+C284 c1_1/g xor_7/m3_n18_15# 0.07fF
+C285 and_2/nand_0/w_n6_17# xor_2/B 0.38fF
+C286 xor_6/nand_0/A xor_6/weakinv_1/w_n6_20# 0.05fF
+C287 c1_1/a_n15_1# c1_1/g 0.19fF
+C288 c1_1/p xor_5/m3_n18_15# 0.06fF
+C289 c1_1/g xor_2/nand_0/w_n6_17# 0.11fF
+C290 c1_0/w_n28_n9# c1_0/p 0.09fF
+C291 xor_4/nand_0/out xor_4/m1_0_15# 0.01fF
+C292 xor_4/nand_1/a_0_0# xor_4/m1_75_n60# 0.04fF
+C293 c1_0/c m1_340_19# 0.30fF
+C294 xor_4/nand_0/out xor_4/nand_2/a_7_0# 0.04fF
+C295 c1_1/g xor_2/nand_2/a_7_0# 0.26fF
+C296 xor_1/m1_33_10# xor_1/weakinv_0/w_n6_20# 0.05fF
+C297 xor_2/nand_0/w_n6_17# xor_2/nand_0/out 0.10fF
+C298 xor_1/nand_2/a_7_0# xor_1/nand_0/out 0.04fF
+C299 xor_7/nand_2/A xor_7/nand_0/out 0.03fF
+C300 xor_2/nand_2/a_7_0# xor_2/nand_0/out 0.04fF
+C301 xor_5/nand_0/out xor_5/nand_0/w_n6_17# 0.10fF
+C302 c1_1/g xor_2/nand_0/out 0.19fF
+C303 xor_7/nand_0/A xor_7/m1_3_n43# 0.05fF
+C304 xor_6/nand_2/w_n6_17# xor_6/nand_2/out 0.10fF
+C305 c1_1/g xor_4/m1_33_10# 0.20fF
+C306 xor_1/nand_0/w_n6_17# xor_1/m1_0_15# 0.16fF
+C307 and_1/nand_0/w_n6_17# and_1/nand_0/out 0.10fF
+C308 c1_1/g xor_2/nand_1/a_7_0# 0.26fF
+C309 xor_7/nand_0/A xor_7/m3_33_n10# 0.07fF
+C310 xor_7/nand_1/w_n6_17# xor_7/m3_33_n10# 0.01fF
+C311 xor_3/m1_0_15# xor_3/nand_0/out 0.01fF
+C312 xor_1/weakinv_0/w_n6_20# xor_1/m1_0_15# 0.23fF
+C313 c1_3/a_n6_1# c1_3/a_n15_1# 0.21fF
+C314 c1_2/w_n28_n9# c1_2/c 0.09fF
+C315 c1_1/g xor_5/nand_0/w_n6_17# 0.11fF
+C316 c1_0/w_n28_n9# c1_0/a_n15_1# 0.11fF
+C317 c1_1/g xor_3/m3_n18_15# 0.07fF
+C318 xor_5/nand_1/a_7_0# c1_1/g 0.26fF
+C319 c1_2/p c1_2/g 0.54fF
+C320 xor_3/nand_2/a_7_0# xor_3/nand_2/a_0_0# 0.05fF
+C321 c1_1/g xor_0/nand_2/a_0_0# 0.10fF
+C322 c1_2/inv_0/w_n6_20# c1_2/c 0.06fF
+C323 c1_1/g xor_3/nand_0/w_n6_17# 0.11fF
+C324 c1_1/g and_1/nand_0/a_7_0# 0.26fF
+C325 c1_1/g xor_4/nand_0/A 0.37fF
+C326 m1_n95_n694# xor_2/B 0.15fF
+C327 m1_360_n309# m3_259_n325# 0.08fF
+C328 xor_2/m1_3_n43# xor_2/m3_n28_n43# 0.08fF
+C329 xor_5/nand_0/out xor_5/m1_0_15# 0.01fF
+C330 c1_1/g xor_0/m3_n28_n43# 0.09fF
+C331 c1_1/g xor_1/m3_n28_n43# 0.09fF
+C332 xor_1/nand_2/w_n6_17# xor_1/nand_2/out 0.10fF
+C333 c1_1/g xor_2/nand_1/A 0.02fF
+C334 c1_3/c m3_288_n994# 0.11fF
+C335 c1_1/g xor_0/m1_33_10# 0.20fF
+C336 xor_5/nand_1/w_n6_17# xor_5/nand_2/A 0.10fF
+C337 xor_3/nand_2/A xor_3/m1_75_n60# 0.02fF
+C338 m1_125_n87# and_0/weakinv_0/w_n6_20# 0.05fF
+C339 xor_6/nand_2/A xor_6/nand_2/out 0.17fF
+C340 xor_7/nand_1/w_n6_17# xor_7/nand_1/A 0.13fF
+C341 m1_125_n87# and_0/nand_0/vdd 0.08fF
+C342 c1_1/g xor_5/m1_0_15# 0.10fF
+C343 c1_3/a_n15_1# c1_3/w_n28_n9# 0.11fF
+C344 c1_0/g c1_1/g 0.19fF
+C345 c1_3/c xor_7/B 0.05fF
+C346 xor_7/nand_1/a_0_0# xor_7/nand_1/a_7_0# 0.05fF
+C347 and_1/nand_0/A and_1/nand_0/a_0_0# 0.05fF
+C348 xor_4/m3_n18_15# xor_4/m1_0_15# 0.08fF
+C349 xor_7/nand_2/w_n6_17# xor_7/nand_0/out 0.10fF
+C350 c1_1/g xor_0/nand_2/w_n6_17# 0.11fF
+C351 xor_1/nand_0/out xor_1/m1_0_15# 0.01fF
+C352 c1_2/p c1_2/a_n15_1# 0.13fF
+C353 c1_1/g xor_6/nand_2/out 0.19fF
+C354 c1_3/w_n28_n9# c1_3/g 0.09fF
+C355 c1_1/g xor_7/nand_0/a_7_0# 0.26fF
+C356 c1_1/g xor_0/nand_1/a_7_0# 0.26fF
+C357 xor_4/nand_1/a_0_0# xor_4/nand_1/a_7_0# 0.05fF
+C358 c1_1/g c1_3/c 0.16fF
+C359 c1_1/g m3_n280_n666# 0.36fF
+C360 xor_5/nand_0/w_n6_17# xor_5/m1_0_15# 0.16fF
+C361 xor_0/m1_0_15# xor_0/nand_0/a_7_0# 0.03fF
+C362 xor_6/nand_1/w_n6_17# xor_6/m1_75_n60# 0.13fF
+C363 xor_4/m3_33_n10# xor_4/nand_1/w_n6_17# 0.01fF
+C364 xor_2/m3_n28_n43# xor_2/B 0.06fF
+C365 c1_1/g xor_3/nand_1/A 0.02fF
+C366 xor_7/nand_0/w_n6_17# xor_7/nand_0/A 0.13fF
+C367 xor_2/nand_2/out xor_2/nand_2/w_n6_17# 0.10fF
+C368 c1_1/g xor_0/weakinv_0/w_n6_20# 0.06fF
+C369 xor_3/nand_2/w_n6_17# xor_3/nand_2/a_0_0# 0.05fF
+C370 c1_1/g xor_0/nand_0/w_n6_17# 0.11fF
+C371 xor_7/m1_0_15# xor_7/m1_33_10# 0.16fF
+C372 c1_0/a_n15_1# c1_0/a_n6_1# 0.21fF
+C373 xor_2/nand_1/a_0_0# xor_2/nand_1/w_n6_17# 0.05fF
+C374 xor_0/nand_2/w_n6_17# xor_0/nand_2/a_0_0# 0.05fF
+C375 xor_5/nand_0/out xor_5/nand_2/a_7_0# 0.04fF
+C376 xor_3/nand_2/w_n6_17# xor_3/nand_2/A 0.10fF
+C377 and_3/nand_0/w_n6_17# and_3/nand_0/out 0.10fF
+C378 c1_1/g xor_7/nand_2/a_0_0# 0.10fF
+C379 c1_1/g xor_6/m3_n18_15# 0.07fF
+C380 c1_1/g xor_1/nand_1/A 0.02fF
+C381 m1_153_n393# and_1/nand_0/vdd 0.08fF
+C382 xor_7/m1_0_15# xor_7/m3_n18_15# 0.08fF
+C383 c1_2/w_n28_n9# c1_2/g 0.09fF
+C384 xor_7/weakinv_1/w_n6_20# xor_7/m3_3_n44# 0.00fF
+C385 c1_1/g xor_5/nand_0/a_0_0# 0.10fF
+C386 c1_1/g xor_6/nand_1/a_0_0# 0.10fF
+C387 c1_1/g xor_7/m1_0_15# 0.10fF
+C388 c1_1/g xor_3/m3_33_n10# 0.11fF
+C389 xor_7/m3_n28_n43# xor_7/m3_3_n44# 0.01fF
+C390 c1_1/p c1_1/c 0.08fF
+C391 c1_2/p c1_1/inv_0/w_n6_20# 0.03fF
+C392 xor_5/nand_2/a_7_0# c1_1/g 0.26fF
+C393 xor_5/m1_3_n43# xor_5/m3_n28_n43# 0.08fF
+C394 c1_1/g xor_3/nand_0/a_7_0# 0.26fF
+C395 c1_1/g xor_5/weakinv_0/w_n6_20# 0.08fF
+C396 xor_6/nand_0/A c1_1/g 0.37fF
+C397 xor_4/nand_1/A xor_4/nand_1/w_n6_17# 0.13fF
+C398 c1_1/g xor_1/nand_1/a_7_0# 0.26fF
+C399 xor_1/m1_3_n43# xor_1/weakinv_1/w_n6_20# 0.12fF
+C400 xor_3/m3_n28_n43# xor_3/m1_3_n43# 0.08fF
+C401 and_3/weakinv_0/w_n6_20# and_3/nand_0/vdd 0.06fF
+C402 xor_5/m1_3_n43# c1_1/g 0.06fF
+C403 c1_1/g c1_0/p 0.32fF
+C404 xor_4/nand_2/out c1_1/g 0.19fF
+C405 c1_0/g xor_0/nand_2/w_n6_17# 0.10fF
+C406 c1_1/g xor_0/nand_1/A 0.02fF
+C407 c1_1/g xor_1/m3_3_n44# 0.11fF
+C408 xor_5/nand_0/w_n6_17# xor_5/nand_0/a_0_0# 0.05fF
+C409 c1_1/g xor_1/B 0.01fF
+C410 c1_1/g xor_5/m3_33_n10# 0.11fF
+C411 c1_1/g xor_3/B 0.04fF
+C412 xor_6/nand_2/w_n6_17# xor_6/nand_2/a_0_0# 0.05fF
+C413 xor_5/nand_2/A xor_5/nand_2/w_n6_17# 0.10fF
+C414 xor_4/m3_n28_n43# xor_4/m3_3_n44# 0.01fF
+C415 xor_0/weakinv_0/w_n6_20# xor_0/m1_33_10# 0.05fF
+C416 c1_1/g xor_2/m3_n18_15# 0.07fF
+C417 and_1/nand_0/w_n6_17# and_1/nand_0/a_0_0# 0.05fF
+C418 xor_2/m3_n28_n43# xor_2/m3_3_n44# 0.01fF
+C419 m1_n99_n1077# and_3/nand_0/out 0.02fF
+C420 xor_3/B and_3/nand_0/vdd 0.13fF
+C421 xor_1/m3_33_n10# xor_1/m1_33_10# 0.06fF
+C422 xor_0/nand_1/a_0_0# xor_0/m3_3_n44# 0.01fF
+C423 c1_2/w_n28_n9# c1_2/a_n15_1# 0.11fF
+C424 c1_1/g xor_4/nand_1/w_n6_17# 0.11fF
+C425 c1_1/g xor_4/nand_0/a_0_0# 0.10fF
+C426 and_1/weakinv_0/w_n6_20# and_1/nand_0/out 0.10fF
+C427 xor_7/nand_1/a_0_0# xor_7/m3_3_n44# 0.01fF
+C428 xor_7/nand_2/A xor_7/m3_33_n10# 0.05fF
+C429 c1_3/p c1_2/inv_0/w_n6_20# 0.04fF
+C430 xor_6/m1_33_10# c1_1/g 0.20fF
+C431 c1_1/g c1_0/a_n15_1# 0.19fF
+C432 c1_1/g xor_0/nand_0/out 0.19fF
+C433 xor_3/nand_2/a_7_0# xor_3/nand_0/out 0.04fF
+C434 xor_5/weakinv_1/w_n6_20# xor_5/m3_3_n44# 0.00fF
+C435 c1_1/g xor_2/m1_3_n43# 0.06fF
+C436 c1_1/g xor_7/nand_1/a_7_0# 0.26fF
+C437 xor_3/nand_2/out m3_288_n994# 0.12fF
+C438 m1_344_n636# m3_274_n646# 0.08fF
+C439 and_2/nand_0/vdd m3_n280_n666# 0.18fF
+C440 xor_5/nand_0/a_0_0# xor_5/m1_0_15# 0.14fF
+C441 xor_2/nand_0/w_n6_17# xor_2/nand_0/A 0.13fF
+C442 xor_4/nand_1/a_0_0# xor_4/m3_3_n44# 0.01fF
+C443 xor_4/nand_2/A xor_4/m3_33_n10# 0.05fF
+C444 xor_1/nand_2/w_n6_17# xor_1/nand_2/a_0_0# 0.05fF
+C445 xor_0/nand_1/w_n6_17# xor_0/nand_1/a_0_0# 0.05fF
+C446 c1_1/g xor_2/nand_1/w_n6_17# 0.11fF
+C447 xor_1/m3_n28_n43# xor_1/m3_3_n44# 0.01fF
+C448 xor_1/m3_n28_n43# xor_1/B 0.06fF
+C449 xor_2/m1_0_15# xor_2/nand_0/a_0_0# 0.14fF
+C450 xor_5/m1_75_n60# xor_5/nand_1/A 0.03fF
+C451 xor_5/nand_1/w_n6_17# xor_5/nand_1/a_0_0# 0.05fF
+C452 c1_1/g xor_2/nand_0/A 0.37fF
+C453 m1_344_n636# c1_2/c 0.30fF
+C454 c1_1/g xor_3/nand_1/a_7_0# 0.26fF
+C455 xor_5/weakinv_0/w_n6_20# xor_5/m1_0_15# 0.23fF
+C456 xor_3/nand_1/a_0_0# xor_3/m1_75_n60# 0.04fF
+C457 xor_2/nand_0/out xor_2/nand_0/A 0.18fF
+C458 xor_0/nand_1/w_n6_17# xor_0/m3_3_n44# 0.00fF
+C459 and_0/nand_0/A and_0/nand_0/out 0.56fF
+C460 c1_3/g m3_288_n994# 0.07fF
+C461 xor_7/m1_0_15# xor_7/nand_0/a_7_0# 0.03fF
+C462 c1_3/p c1_3/w_n28_n9# 0.09fF
+C463 xor_0/nand_0/out xor_0/nand_2/a_0_0# 0.14fF
+C464 xor_6/nand_0/w_n6_17# xor_6/nand_0/out 0.10fF
+C465 xor_4/nand_2/w_n6_17# c1_1/g 0.11fF
+C466 c1_1/g xor_0/m3_n18_15# 0.13fF
+C467 c1_0/g c1_0/p 0.72fF
+C468 xor_7/m1_75_n60# xor_7/nand_1/a_7_0# 0.04fF
+C469 xor_7/nand_1/A xor_7/nand_2/A 0.18fF
+C470 c1_0/w_n28_n9# m1_340_19# 0.09fF
+C471 xor_2/nand_1/a_0_0# xor_2/m3_3_n44# 0.01fF
+C472 xor_2/nand_2/A xor_2/m3_33_n10# 0.05fF
+C473 c1_1/g xor_2/m1_33_10# 0.20fF
+C474 m1_n51_n405# and_1/nand_0/A 0.03fF
+C475 c1_1/g xor_3/nand_2/out 0.19fF
+C476 xor_4/nand_0/out xor_4/nand_0/w_n6_17# 0.10fF
+C477 and_2/weakinv_0/w_n6_20# and_2/nand_0/vdd 0.06fF
+C478 c1_1/g xor_6/nand_2/a_0_0# 0.10fF
+C479 xor_3/weakinv_1/w_n6_20# xor_3/m1_3_n43# 0.12fF
+C480 xor_3/m3_3_n44# xor_3/nand_1/w_n6_17# 0.00fF
+C481 xor_3/nand_0/A xor_3/m1_0_15# 0.02fF
+C482 xor_7/nand_0/out xor_7/nand_2/out 0.01fF
+C483 xor_3/nand_1/A xor_3/m3_33_n10# 0.07fF
+C484 xor_4/nand_1/A xor_4/nand_2/A 0.18fF
+C485 c1_1/g c1_3/a_n15_1# 0.19fF
+C486 xor_1/m3_n18_15# m1_n51_n405# 0.06fF
+C487 c1_1/g xor_1/nand_2/w_n6_17# 0.11fF
+C488 c1_1/g c1_2/c 0.16fF
+C489 xor_6/m3_33_n10# xor_6/nand_1/A 0.07fF
+C490 xor_6/m3_3_n44# xor_6/nand_1/w_n6_17# 0.00fF
+C491 m1_n51_n405# m3_n261_n362# 0.16fF
+C492 c1_1/g xor_2/B 0.04fF
+C493 c1_0/g m3_292_7# 0.03fF
+C494 c1_3/inv_0/w_n6_20# xor_7/B 0.03fF
+C495 xor_2/nand_1/w_n6_17# xor_2/nand_1/A 0.13fF
+C496 c1_1/g xor_3/nand_1/w_n6_17# 0.11fF
+C497 c1_0/c c1_0/inv_0/w_n6_20# 0.06fF
+C498 c1_1/g c1_3/g 0.18fF
+C499 c1_0/g xor_0/nand_0/out 0.01fF
+C500 xor_6/m1_75_n60# xor_6/nand_2/A 0.02fF
+C501 xor_3/nand_2/w_n6_17# xor_3/nand_0/out 0.10fF
+C502 xor_2/m1_0_15# xor_2/weakinv_0/w_n6_20# 0.23fF
+C503 xor_0/nand_2/w_n6_17# xor_0/nand_0/out 0.10fF
+C504 xor_5/nand_2/w_n6_17# xor_5/nand_2/out 0.10fF
+C505 and_3/nand_0/w_n6_17# and_3/nand_0/a_0_0# 0.05fF
+C506 c1_3/g and_3/nand_0/vdd 0.12fF
+C507 c1_1/g xor_7/nand_0/out 0.19fF
+C508 xor_7/weakinv_1/w_n6_20# xor_7/m1_3_n43# 0.12fF
+C509 c1_1/g c1_3/inv_0/w_n6_20# 0.06fF
+C510 xor_0/m3_33_n10# xor_0/nand_1/w_n6_17# 0.01fF
+C511 xor_3/nand_0/A xor_3/nand_0/out 0.18fF
+C512 xor_1/nand_0/out xor_1/nand_0/w_n6_17# 0.10fF
+C513 c1_1/g xor_2/weakinv_1/w_n6_20# 0.06fF
+C514 xor_4/nand_2/A c1_1/g 0.43fF
+C515 xor_6/weakinv_1/w_n6_20# xor_6/m3_3_n44# 0.00fF
+C516 xor_7/m1_3_n43# xor_7/m3_n28_n43# 0.08fF
+C517 c1_1/w_n28_n9# c1_1/c 0.09fF
+C518 c1_1/g and_0/nand_0/out 0.07fF
+C519 c1_1/p c1_1/a_n15_1# 0.13fF
+C520 xor_0/m1_0_15# xor_0/nand_0/A 0.02fF
+C521 xor_0/nand_2/A xor_0/nand_1/w_n6_17# 0.10fF
+C522 c1_2/a_n6_1# c1_2/w_n28_n9# 0.00fF
+C523 xor_5/nand_1/a_0_0# xor_5/m3_3_n44# 0.01fF
+C524 c1_1/inv_0/w_n6_20# c1_1/c 0.06fF
+C525 c1_1/p c1_1/g 1.64fF
+C526 xor_6/m1_0_15# xor_6/nand_0/w_n6_17# 0.16fF
+C527 c1_1/g xor_3/m1_33_10# 0.20fF
+C528 xor_0/nand_0/w_n6_17# xor_0/nand_0/out 0.10fF
+C529 c1_1/g xor_7/m3_3_n44# 0.11fF
+C530 xor_1/nand_2/A xor_1/nand_1/w_n6_17# 0.10fF
+C531 and_2/nand_0/w_n6_17# and_2/nand_0/out 0.10fF
+C532 xor_4/nand_2/a_0_0# c1_1/g 0.10fF
+C533 xor_4/nand_1/a_7_0# xor_4/m1_75_n60# 0.04fF
+C534 xor_0/m1_75_n60# xor_0/nand_1/a_0_0# 0.04fF
+C535 xor_4/m1_3_n43# xor_4/m3_n28_n43# 0.08fF
+C536 xor_0/nand_2/A xor_0/m3_33_n10# 0.05fF
+C537 xor_6/nand_2/w_n6_17# xor_6/nand_0/out 0.10fF
+C538 c1_1/g xor_2/m3_3_n44# 0.11fF
+C539 xor_5/nand_0/out xor_5/nand_0/A 0.18fF
+C540 c1_1/g xor_3/nand_0/a_0_0# 0.10fF
+C541 xor_7/nand_0/w_n6_17# xor_7/nand_0/a_0_0# 0.05fF
+C542 and_1/nand_0/w_n6_17# m1_n51_n405# 0.13fF
+C543 and_0/nand_0/vdd m3_n262_n59# 0.16fF
+C544 xor_5/nand_2/A xor_5/nand_2/out 0.17fF
+C545 m1_n99_n1077# and_3/nand_0/a_0_0# 0.15fF
+C546 xor_1/nand_2/a_7_0# xor_1/nand_2/a_0_0# 0.05fF
+C547 xor_0/m1_75_n60# xor_0/m3_3_n44# 0.04fF
+C548 xor_6/nand_0/a_0_0# xor_6/nand_0/w_n6_17# 0.05fF
+C549 c1_1/g xor_1/nand_1/a_0_0# 0.10fF
+C550 xor_4/nand_0/a_7_0# xor_4/m1_0_15# 0.03fF
+C551 c1_0/p m3_292_7# 0.00fF
+C552 xor_7/m1_75_n60# xor_7/m3_3_n44# 0.04fF
+C553 xor_3/nand_0/A xor_3/m1_3_n43# 0.05fF
+C554 xor_5/nand_1/A c1_1/g 0.02fF
+C555 c1_3/a_n15_1# c1_3/c 0.09fF
+C556 c1_1/g xor_6/nand_0/a_7_0# 0.26fF
+C557 c1_1/g xor_5/nand_0/A 0.37fF
+C558 c1_0/a_n15_1# c1_0/p 0.13fF
+C559 xor_2/nand_2/A xor_2/nand_2/w_n6_17# 0.10fF
+C560 xor_1/nand_2/A xor_1/nand_0/out 0.03fF
+C561 c1_1/g and_1/nand_0/A 0.02fF
+C562 c1_1/c m3_259_n325# 0.09fF
+C563 xor_2/B m3_n280_n666# 0.13fF
+C564 c1_1/g c1_2/g 0.18fF
+C565 m1_n95_n694# and_2/nand_0/out 0.03fF
+C566 xor_2/B and_2/nand_0/vdd 0.08fF
+C567 xor_0/nand_1/w_n6_17# xor_0/m1_75_n60# 0.13fF
+C568 c1_3/p m3_288_n994# 0.03fF
+C569 xor_3/nand_0/a_0_0# xor_3/nand_0/w_n6_17# 0.05fF
+C570 xor_5/nand_1/w_n6_17# xor_5/m1_75_n60# 0.13fF
+C571 c1_1/g xor_1/m3_n18_15# 0.07fF
+C572 c1_3/inv_0/w_n6_20# c1_3/c 0.06fF
+C573 m1_344_n636# c1_2/a_n15_1# 0.08fF
+C574 xor_6/m3_n28_n43# c1_3/p 0.06fF
+C575 xor_5/nand_0/w_n6_17# xor_5/nand_0/A 0.13fF
+C576 xor_3/nand_1/A xor_3/nand_1/w_n6_17# 0.13fF
+C577 xor_6/nand_2/A xor_6/nand_0/out 0.03fF
+C578 xor_1/nand_1/A xor_1/m1_75_n60# 0.03fF
+C579 c1_1/g xor_1/nand_2/a_7_0# 0.26fF
+C580 c1_1/g m3_n261_n362# 0.24fF
+C581 xor_2/nand_2/out xor_2/nand_2/A 0.17fF
+C582 xor_4/nand_2/out xor_4/nand_2/w_n6_17# 0.10fF
+C583 c1_1/g xor_1/nand_0/a_0_0# 0.10fF
+C584 xor_7/nand_1/w_n6_17# xor_7/nand_2/A 0.10fF
+C585 xor_2/nand_0/a_7_0# xor_2/nand_0/a_0_0# 0.05fF
+C586 and_0/nand_0/a_7_0# and_0/nand_0/vdd 0.05fF
+C587 c1_3/p xor_7/m3_n18_15# 0.06fF
+C588 c1_1/g xor_4/m3_n28_n43# 0.09fF
+C589 c1_1/g xor_6/nand_0/out 0.19fF
+C590 xor_3/m3_33_n10# xor_3/nand_1/w_n6_17# 0.01fF
+C591 xor_3/nand_0/A xor_3/weakinv_1/w_n6_20# 0.05fF
+C592 c1_1/g m1_125_n87# 0.08fF
+C593 xor_7/nand_0/out xor_7/nand_2/a_0_0# 0.14fF
+C594 xor_4/nand_0/w_n6_17# xor_4/m1_0_15# 0.16fF
+C595 xor_1/m1_75_n60# xor_1/nand_1/a_7_0# 0.04fF
+C596 c1_1/g c1_3/p 1.14fF
+C597 xor_0/nand_2/A xor_0/m1_75_n60# 0.02fF
+C598 xor_6/m3_n28_n43# xor_6/m3_3_n44# 0.01fF
+C599 xor_2/nand_0/A xor_2/m1_3_n43# 0.05fF
+C600 and_3/weakinv_0/w_n6_20# c1_3/g 0.05fF
+C601 xor_0/nand_0/A xor_0/m3_33_n10# 0.07fF
+C602 c1_1/g c1_2/a_n15_1# 0.19fF
+C603 xor_6/m3_33_n10# xor_6/nand_1/w_n6_17# 0.01fF
+C604 xor_1/m3_3_n44# xor_1/m1_75_n60# 0.04fF
+C605 xor_7/m1_0_15# xor_7/nand_0/out 0.01fF
+C606 xor_5/nand_0/A xor_5/m1_0_15# 0.02fF
+C607 xor_0/weakinv_1/w_n6_20# xor_0/m3_3_n44# 0.00fF
+C608 xor_1/nand_0/A xor_1/m1_0_15# 0.02fF
+C609 and_0/nand_0/w_n6_17# and_0/nand_0/vdd 0.20fF
+C610 xor_6/m1_75_n60# xor_6/nand_1/a_0_0# 0.04fF
+C611 xor_1/m3_33_n10# xor_1/nand_1/w_n6_17# 0.01fF
+C612 c1_1/g xor_3/nand_2/a_0_0# 0.10fF
+C613 xor_4/m3_3_n44# xor_4/m1_75_n60# 0.04fF
+C614 m1_367_n980# c1_3/w_n28_n9# 0.09fF
+C615 c1_1/w_n28_n9# c1_1/a_n6_1# 0.00fF
+C616 xor_5/nand_2/w_n6_17# xor_5/nand_2/a_0_0# 0.05fF
+C617 c1_1/g xor_3/nand_2/A 0.43fF
+C618 and_3/nand_0/w_n6_17# m1_n99_n1077# 0.21fF
+C619 xor_6/weakinv_1/w_n6_20# xor_6/m1_3_n43# 0.12fF
+C620 c1_1/g xor_0/nand_0/a_0_0# 0.10fF
+C621 xor_2/nand_2/A xor_2/m1_75_n60# 0.02fF
+C622 c1_1/g xor_1/m1_33_10# 0.20fF
+C623 and_0/weakinv_0/w_n6_20# and_0/nand_0/vdd 0.06fF
+C624 xor_4/nand_1/a_0_0# c1_1/g 0.10fF
+C625 xor_4/nand_2/out xor_4/nand_2/A 0.17fF
+C626 c1_1/g xor_7/nand_2/a_7_0# 0.26fF
+C627 c1_1/g xor_6/m3_3_n44# 0.11fF
+C628 xor_3/m3_33_n10# xor_3/m1_33_10# 0.06fF
+C629 xor_2/nand_2/a_0_0# xor_2/nand_2/w_n6_17# 0.05fF
+C630 xor_7/m1_33_10# xor_7/m3_33_n10# 0.06fF
+C631 c1_1/w_n28_n9# c1_1/a_n15_1# 0.11fF
+C632 m1_153_n393# m3_259_n325# 0.10fF
+C633 c1_1/g xor_5/nand_0/a_7_0# 0.26fF
+C634 c1_1/g xor_6/nand_1/a_7_0# 0.26fF
+C635 c1_1/w_n28_n9# c1_1/g 0.17fF
+C636 c1_1/g xor_7/m1_3_n43# 0.06fF
+C637 xor_5/m1_75_n60# xor_5/m3_3_n44# 0.04fF
+C638 c1_1/g xor_1/m1_0_15# 0.10fF
+C639 c1_1/g xor_7/m3_33_n10# 0.11fF
+C640 and_2/nand_0/w_n6_17# and_2/nand_0/a_0_0# 0.05fF
+C641 c1_2/g and_2/nand_0/vdd 0.08fF
+C642 c1_1/c m1_360_n309# 0.32fF
+C643 c1_1/inv_0/w_n6_20# c1_1/g 0.06fF
+C644 xor_4/nand_2/A xor_4/nand_1/w_n6_17# 0.10fF
+C645 xor_4/nand_0/out c1_1/g 0.19fF
+C646 xor_1/nand_2/A xor_1/m3_33_n10# 0.05fF
+C647 xor_3/nand_0/a_0_0# xor_3/nand_0/a_7_0# 0.05fF
+C648 xor_6/m1_0_15# c1_1/g 0.10fF
+C649 c1_0/g m1_125_n87# 0.46fF
+C650 xor_2/weakinv_1/w_n6_20# xor_2/m1_3_n43# 0.12fF
+C651 c1_1/g xor_2/m3_33_n10# 0.11fF
+C652 c1_1/g xor_3/weakinv_0/w_n6_20# 0.06fF
+C653 c1_1/g and_3/nand_0/out 0.05fF
+C654 xor_7/weakinv_1/w_n6_20# xor_7/nand_0/A 0.05fF
+C655 xor_6/nand_0/out xor_6/nand_2/out 0.01fF
+C656 xor_0/m1_3_n43# xor_0/m3_3_n44# 0.07fF
+C657 xor_1/nand_1/a_0_0# xor_1/nand_1/a_7_0# 0.05fF
+C658 and_3/nand_0/a_0_0# and_3/nand_0/a_7_0# 0.05fF
+C659 and_3/nand_0/vdd and_3/nand_0/out 0.19fF
+C660 xor_2/weakinv_1/w_n6_20# xor_2/nand_0/A 0.05fF
+C661 c1_2/c m3_274_n646# 0.12fF
+C662 xor_1/nand_1/a_0_0# xor_1/m3_3_n44# 0.01fF
+C663 and_2/weakinv_0/w_n6_20# c1_2/g 0.05fF
+C664 c1_3/p c1_3/c 0.08fF
+C665 xor_5/nand_1/w_n6_17# c1_1/g 0.11fF
+C666 xor_5/m1_3_n43# xor_5/nand_0/A 0.05fF
+C667 xor_6/nand_0/a_0_0# c1_1/g 0.10fF
+C668 xor_5/nand_1/A xor_5/m3_33_n10# 0.07fF
+C669 c1_1/g xor_7/nand_1/A 0.02fF
+C670 xor_5/m3_33_n10# xor_5/nand_0/A 0.07fF
+C671 xor_4/nand_0/out xor_4/nand_0/A 0.18fF
+C672 xor_4/nand_2/A xor_4/nand_2/w_n6_17# 0.10fF
+C673 xor_1/B and_1/nand_0/A 0.15fF
+C674 xor_2/nand_0/w_n6_17# xor_2/nand_0/a_0_0# 0.05fF
+C675 c1_1/g m3_259_n325# 0.18fF
+C676 m1_n95_n694# and_2/nand_0/a_0_0# 0.16fF
+C677 xor_2/m1_3_n43# xor_2/m3_3_n44# 0.07fF
+C678 xor_5/nand_0/a_7_0# xor_5/m1_0_15# 0.03fF
+C679 c1_1/g xor_2/nand_0/a_0_0# 0.10fF
+C680 xor_1/nand_0/out xor_1/nand_2/out 0.01fF
+C681 xor_1/nand_2/A xor_1/nand_2/out 0.17fF
+C682 xor_5/m1_75_n60# xor_5/nand_2/A 0.02fF
+C683 xor_2/nand_1/A xor_2/m3_33_n10# 0.07fF
+C684 xor_2/nand_1/w_n6_17# xor_2/m3_3_n44# 0.00fF
+C685 c1_1/g c1_2/a_n6_1# 0.03fF
+C686 xor_4/nand_2/a_0_0# xor_4/nand_2/w_n6_17# 0.05fF
+C687 xor_3/nand_1/A xor_3/nand_2/A 0.18fF
+C688 xor_7/m1_75_n60# xor_7/nand_1/A 0.03fF
+C689 xor_7/nand_1/w_n6_17# xor_7/nand_1/a_0_0# 0.05fF
+C690 c1_0/w_n28_n9# c1_0/c 0.09fF
+C691 m1_153_n393# and_1/weakinv_0/w_n6_20# 0.05fF
+C692 c1_1/g xor_3/m1_0_15# 0.10fF
+C693 c1_2/p c1_2/w_n28_n9# 0.09fF
+C694 xor_6/nand_0/A xor_6/nand_0/out 0.18fF
+C695 m1_340_19# c1_0/p 0.02fF
+C696 xor_0/nand_0/w_n6_17# xor_0/nand_0/a_0_0# 0.05fF
+C697 and_1/nand_0/A and_1/nand_0/vdd 0.17fF
+C698 m1_n51_n405# and_1/nand_0/out 0.02fF
+C699 xor_4/m3_3_n44# xor_4/weakinv_1/w_n6_20# 0.00fF
+C700 c1_1/g xor_4/m3_n18_15# 0.07fF
+C701 c1_1/g xor_7/nand_0/w_n6_17# 0.11fF
+C702 xor_6/m1_3_n43# xor_6/m3_n28_n43# 0.08fF
+C703 c1_1/g xor_6/nand_2/a_7_0# 0.26fF
+C704 xor_7/nand_2/a_0_0# xor_7/nand_2/a_7_0# 0.05fF
+C705 c1_1/g xor_1/nand_0/a_7_0# 0.26fF
+C706 xor_3/nand_1/a_0_0# xor_3/m3_3_n44# 0.01fF
+C707 xor_3/nand_2/A xor_3/m3_33_n10# 0.05fF
+C708 m1_367_n980# m3_288_n994# 0.03fF
+C709 xor_5/m3_n28_n43# xor_5/m3_3_n44# 0.01fF
+C710 xor_3/m1_0_15# xor_3/m3_n18_15# 0.08fF
+C711 xor_6/m3_3_n44# xor_6/nand_1/a_0_0# 0.01fF
+C712 xor_6/m3_33_n10# xor_6/nand_2/A 0.05fF
+C713 and_1/nand_0/vdd m3_n261_n362# 0.18fF
+C714 c1_1/g and_2/nand_0/out 0.05fF
+C715 xor_1/nand_0/A xor_1/weakinv_1/w_n6_20# 0.05fF
+C716 m1_340_19# m3_292_7# 0.07fF
+C717 xor_6/nand_1/w_n6_17# xor_6/nand_1/A 0.13fF
+C718 xor_4/m1_0_15# xor_4/weakinv_0/w_n6_20# 0.23fF
+C719 c1_1/g xor_3/nand_0/out 0.19fF
+C720 xor_0/nand_0/A xor_0/weakinv_1/w_n6_20# 0.05fF
+C721 xor_5/nand_0/a_0_0# xor_5/nand_0/a_7_0# 0.05fF
+C722 m1_340_19# c1_0/a_n15_1# 0.08fF
+C723 c1_1/g xor_3/nand_1/a_0_0# 0.10fF
+C724 c1_1/g xor_2/weakinv_0/w_n6_20# 0.06fF
+C725 m1_125_n87# m3_292_7# 0.14fF
+C726 xor_5/nand_2/w_n6_17# xor_5/nand_0/out 0.10fF
+C727 xor_6/nand_1/a_0_0# xor_6/nand_1/a_7_0# 0.05fF
+C728 c1_1/g xor_5/m3_3_n44# 0.11fF
+C729 xor_3/m1_0_15# xor_3/nand_0/w_n6_17# 0.16fF
+C730 c1_1/g xor_0/m1_0_15# 0.10fF
+C731 c1_1/g xor_6/m1_3_n43# 0.06fF
+C732 and_0/nand_0/A m3_n262_n59# 0.17fF
+C733 xor_3/m3_n28_n43# xor_3/m3_3_n44# 0.01fF
+C734 c1_1/g xor_2/nand_2/w_n6_17# 0.11fF
+C735 xor_2/nand_1/a_0_0# xor_2/m1_75_n60# 0.04fF
+C736 xor_1/nand_1/a_0_0# xor_1/m1_75_n60# 0.04fF
+C737 xor_1/m1_3_n43# xor_1/nand_0/A 0.05fF
+C738 c1_1/g xor_6/m3_33_n10# 0.11fF
+C739 xor_6/m1_0_15# xor_6/m3_n18_15# 0.08fF
+C740 m1_153_n393# and_1/nand_0/out 0.05fF
+C741 c1_2/g m3_274_n646# 0.09fF
+C742 xor_2/nand_0/out xor_2/nand_2/w_n6_17# 0.10fF
+C743 xor_2/weakinv_1/w_n6_20# xor_2/m3_3_n44# 0.00fF
+C744 c1_1/g xor_6/weakinv_0/w_n6_20# 0.06fF
+C745 xor_5/nand_2/w_n6_17# c1_1/g 0.11fF
+C746 c1_1/g xor_3/m3_n28_n43# 0.09fF
+C747 m1_n99_n1077# m3_n267_n1034# 0.11fF
+C748 c1_2/p c1_1/c 0.05fF
+C749 xor_1/nand_0/w_n6_17# xor_1/nand_0/A 0.13fF
+C750 c1_1/g xor_1/weakinv_1/w_n6_20# 0.06fF
+C751 c1_1/g xor_0/nand_0/a_7_0# 0.26fF
+C752 and_2/nand_0/w_n6_17# m1_n95_n694# 0.22fF
+C753 c1_1/a_n15_1# m1_360_n309# 0.10fF
+C754 xor_4/nand_1/A xor_4/m1_75_n60# 0.03fF
+C755 xor_4/nand_1/a_0_0# xor_4/nand_1/w_n6_17# 0.05fF
+C756 xor_3/nand_0/w_n6_17# xor_3/nand_0/out 0.10fF
+C757 xor_6/m1_0_15# xor_6/nand_0/A 0.02fF
+C758 xor_4/nand_0/out xor_4/nand_2/out 0.01fF
+C759 xor_3/m3_3_n44# xor_3/m1_3_n43# 0.07fF
+C760 c1_1/g xor_2/nand_2/out 0.19fF
+C761 and_3/weakinv_0/w_n6_20# and_3/nand_0/out 0.10fF
+C762 c1_1/g xor_4/m1_0_15# 0.10fF
+C763 xor_4/nand_2/a_7_0# c1_1/g 0.26fF
+C764 xor_7/nand_2/A xor_7/nand_2/w_n6_17# 0.10fF
+C765 c1_1/g xor_0/nand_1/a_0_0# 0.10fF
+C766 c1_0/c c1_0/a_n6_1# 0.04fF
+C767 xor_2/nand_2/out xor_2/nand_0/out 0.01fF
+C768 c1_1/g xor_1/m1_3_n43# 0.06fF
+C769 c1_1/g and_3/nand_0/a_0_0# 0.02fF
+C770 xor_5/nand_2/A xor_5/nand_0/out 0.03fF
+C771 xor_6/nand_0/out xor_6/nand_2/a_0_0# 0.14fF
+C772 xor_0/m1_0_15# xor_0/m1_33_10# 0.16fF
+C773 xor_4/m1_33_10# xor_4/m1_0_15# 0.16fF
+C774 c1_1/g xor_3/m1_3_n43# 0.06fF
+C775 and_1/nand_0/w_n6_17# and_1/nand_0/vdd 0.16fF
+C776 c1_1/g xor_0/m3_3_n44# 0.11fF
+C777 m1_n99_n1077# and_3/nand_0/a_7_0# 0.04fF
+C778 xor_3/B and_3/nand_0/out 0.35fF
+C779 and_3/nand_0/a_0_0# and_3/nand_0/vdd 0.08fF
+C780 xor_0/nand_0/A xor_0/m1_3_n43# 0.05fF
+C781 c1_3/p c1_3/a_n15_1# 0.13fF
+C782 xor_2/nand_0/a_7_0# xor_2/m1_0_15# 0.03fF
+C783 c1_1/g xor_1/nand_0/w_n6_17# 0.11fF
+C784 c1_1/g m3_n262_n59# 0.37fF
+C785 c1_1/g xor_7/nand_0/A 0.37fF
+C786 c1_3/p c1_2/c 0.05fF
+C787 xor_5/nand_1/w_n6_17# xor_5/m3_33_n10# 0.01fF
+C788 xor_5/nand_2/A c1_1/g 0.43fF
+C789 xor_6/m1_0_15# xor_6/m1_33_10# 0.16fF
+C790 c1_1/g xor_7/nand_1/w_n6_17# 0.11fF
+C791 c1_1/g c1_0/inv_0/w_n6_20# 0.06fF
+C792 c1_1/g xor_1/weakinv_0/w_n6_20# 0.06fF
+C793 c1_2/a_n15_1# c1_2/c 0.09fF
+C794 xor_3/nand_2/out xor_3/nand_2/A 0.17fF
+C795 c1_1/g and_1/nand_0/out 0.05fF
+C796 c1_3/p c1_3/g 0.45fF
+C797 xor_4/nand_0/A xor_4/m1_0_15# 0.02fF
+C798 c1_1/g xor_0/nand_1/w_n6_17# 0.11fF
+C799 and_2/nand_0/a_0_0# and_2/nand_0/a_7_0# 0.05fF
+C800 and_2/nand_0/vdd and_2/nand_0/out 0.19fF
+C801 xor_3/m3_3_n44# xor_3/weakinv_1/w_n6_20# 0.00fF
+C802 xor_1/nand_0/out xor_1/nand_2/a_0_0# 0.14fF
+C803 c1_1/g xor_1/nand_1/w_n6_17# 0.11fF
+C804 and_0/nand_0/A and_0/nand_0/w_n6_17# 0.39fF
+C805 xor_1/nand_0/out xor_1/nand_0/A 0.18fF
+C806 xor_1/m3_n28_n43# xor_1/m1_3_n43# 0.08fF
+C807 xor_5/m1_75_n60# xor_5/nand_1/a_0_0# 0.04fF
+C808 xor_2/nand_1/w_n6_17# xor_2/m3_33_n10# 0.01fF
+C809 xor_3/m1_0_15# xor_3/nand_0/a_7_0# 0.03fF
+C810 xor_7/m1_0_15# xor_7/nand_0/w_n6_17# 0.16fF
+C811 xor_2/nand_0/A xor_2/m3_33_n10# 0.07fF
+C812 m1_125_n87# and_0/nand_0/out 0.05fF
+C813 xor_3/nand_2/A xor_3/nand_1/w_n6_17# 0.10fF
+C814 xor_4/nand_0/out xor_4/nand_2/w_n6_17# 0.10fF
+C815 xor_0/m3_n28_n43# xor_0/m3_3_n44# 0.01fF
+C816 xor_7/nand_1/w_n6_17# xor_7/m1_75_n60# 0.13fF
+C817 xor_2/m1_75_n60# xor_2/nand_1/a_7_0# 0.04fF
+C818 c1_3/a_n6_1# c1_3/w_n28_n9# 0.00fF
+C819 c1_1/p xor_4/m3_n28_n43# 0.06fF
+C820 c1_1/g xor_3/weakinv_1/w_n6_20# 0.06fF
+C821 m1_367_n980# c1_3/c 0.28fF
+C822 xor_0/weakinv_0/w_n6_20# xor_0/m1_0_15# 0.23fF
+C823 m3_n267_n1034# Gnd 0.27fF
+C824 m3_288_n994# Gnd 0.24fF
+C825 m3_n280_n666# Gnd 0.38fF
+C826 m3_274_n646# Gnd 0.25fF
+C827 m3_n261_n362# Gnd 0.36fF
+C828 m3_259_n325# Gnd 0.13fF
+C829 m3_n262_n59# Gnd 0.37fF
+C830 m3_292_7# Gnd 0.05fF
+C831 and_3/nand_0/a_7_0# Gnd 0.06fF
+C832 and_3/nand_0/out Gnd 0.24fF
+C833 and_3/nand_0/vdd Gnd 0.25fF
+C834 and_3/nand_0/a_0_0# Gnd 0.05fF
+C835 xor_3/B Gnd 4.46fF
+C836 m1_n99_n1077# Gnd 4.03fF
+C837 and_3/nand_0/w_n6_17# Gnd 1.16fF
+C838 c1_3/g Gnd 0.49fF
+C839 and_3/weakinv_0/w_n6_20# Gnd 0.65fF
+C840 and_2/nand_0/a_7_0# Gnd 0.06fF
+C841 and_2/nand_0/out Gnd 0.24fF
+C842 and_2/nand_0/vdd Gnd 0.43fF
+C843 and_2/nand_0/a_0_0# Gnd 0.05fF
+C844 xor_2/B Gnd 2.47fF
+C845 m1_n95_n694# Gnd 3.29fF
+C846 and_2/nand_0/w_n6_17# Gnd 1.16fF
+C847 and_2/weakinv_0/w_n6_20# Gnd 0.65fF
+C848 and_1/nand_0/a_7_0# Gnd 0.06fF
+C849 and_1/nand_0/out Gnd 0.24fF
+C850 and_1/nand_0/vdd Gnd 0.51fF
+C851 and_1/nand_0/a_0_0# Gnd 0.05fF
+C852 m1_n51_n405# Gnd 3.45fF
+C853 and_1/nand_0/w_n6_17# Gnd 1.16fF
+C854 m1_153_n393# Gnd 0.32fF
+C855 and_1/weakinv_0/w_n6_20# Gnd 0.65fF
+C856 and_0/nand_0/a_7_0# Gnd 0.06fF
+C857 and_0/nand_0/out Gnd 0.24fF
+C858 and_0/nand_0/vdd Gnd 0.78fF
+C859 and_0/nand_0/A Gnd 0.64fF
+C860 and_0/nand_0/w_n6_17# Gnd 1.16fF
+C861 m1_125_n87# Gnd 0.19fF
+C862 and_0/weakinv_0/w_n6_20# Gnd 0.65fF
+C863 xor_7/m3_3_n44# Gnd 0.06fF
+C864 xor_7/m3_n28_n43# Gnd 0.01fF
+C865 xor_7/m3_33_n10# Gnd 0.04fF
+C866 xor_7/m1_3_n43# Gnd 0.41fF
+C867 xor_7/B Gnd 0.34fF
+C868 xor_7/nand_2/a_7_0# Gnd 0.06fF
+C869 xor_7/nand_2/out Gnd 0.09fF
+C870 xor_7/nand_2/a_0_0# Gnd 0.05fF
+C871 xor_7/nand_0/out Gnd 0.40fF
+C872 xor_7/nand_2/w_n6_17# Gnd 1.16fF
+C873 xor_7/nand_1/a_7_0# Gnd 0.06fF
+C874 xor_7/nand_2/A Gnd 0.89fF
+C875 xor_7/nand_1/a_0_0# Gnd 0.05fF
+C876 xor_7/nand_1/A Gnd 0.31fF
+C877 xor_7/m1_75_n60# Gnd 0.29fF
+C878 xor_7/nand_1/w_n6_17# Gnd 1.16fF
+C879 xor_7/nand_0/a_7_0# Gnd 0.06fF
+C880 xor_7/nand_0/a_0_0# Gnd 0.05fF
+C881 xor_7/nand_0/w_n6_17# Gnd 1.16fF
+C882 xor_7/m1_33_10# Gnd 0.10fF
+C883 xor_7/weakinv_0/w_n6_20# Gnd 0.65fF
+C884 xor_7/nand_0/A Gnd 0.83fF
+C885 xor_7/weakinv_1/w_n6_20# Gnd 0.65fF
+C886 c1_3/a_n6_1# Gnd 0.00fF
+C887 m1_367_n980# Gnd 0.37fF
+C888 c1_3/p Gnd 5.07fF
+C889 c1_3/w_n28_n9# Gnd 1.35fF
+C890 c1_3/c Gnd 0.51fF
+C891 c1_3/inv_0/w_n6_20# Gnd 0.65fF
+C892 c1_2/a_n6_1# Gnd 0.00fF
+C893 m1_344_n636# Gnd 0.28fF
+C894 c1_2/p Gnd 4.98fF
+C895 c1_2/w_n28_n9# Gnd 1.35fF
+C896 c1_2/c Gnd 0.51fF
+C897 c1_2/inv_0/w_n6_20# Gnd 0.65fF
+C898 xor_6/m3_3_n44# Gnd 0.06fF
+C899 xor_6/m3_n28_n43# Gnd 0.01fF
+C900 xor_6/m3_33_n10# Gnd 0.04fF
+C901 xor_6/m1_3_n43# Gnd 0.41fF
+C902 xor_6/nand_2/a_7_0# Gnd 0.06fF
+C903 xor_6/nand_2/out Gnd 0.09fF
+C904 xor_6/nand_2/a_0_0# Gnd 0.05fF
+C905 xor_6/nand_0/out Gnd 0.40fF
+C906 xor_6/nand_2/w_n6_17# Gnd 1.16fF
+C907 xor_6/nand_1/a_7_0# Gnd 0.06fF
+C908 xor_6/nand_2/A Gnd 0.89fF
+C909 xor_6/nand_1/a_0_0# Gnd 0.05fF
+C910 xor_6/nand_1/A Gnd 0.31fF
+C911 xor_6/m1_75_n60# Gnd 0.29fF
+C912 xor_6/nand_1/w_n6_17# Gnd 1.16fF
+C913 xor_6/nand_0/a_7_0# Gnd 0.06fF
+C914 xor_6/nand_0/a_0_0# Gnd 0.05fF
+C915 xor_6/nand_0/w_n6_17# Gnd 1.16fF
+C916 xor_6/m1_33_10# Gnd 0.10fF
+C917 xor_6/weakinv_0/w_n6_20# Gnd 0.65fF
+C918 xor_6/nand_0/A Gnd 0.83fF
+C919 xor_6/weakinv_1/w_n6_20# Gnd 0.65fF
+C920 c1_1/a_n6_1# Gnd 0.00fF
+C921 m1_360_n309# Gnd 0.41fF
+C922 c1_1/w_n28_n9# Gnd 1.35fF
+C923 c1_1/c Gnd 0.51fF
+C924 c1_1/inv_0/w_n6_20# Gnd 0.65fF
+C925 xor_5/m3_3_n44# Gnd 0.06fF
+C926 xor_5/m3_n28_n43# Gnd 0.01fF
+C927 xor_5/m3_33_n10# Gnd 0.04fF
+C928 c1_1/g Gnd 91.47fF
+C929 xor_5/m1_3_n43# Gnd 0.41fF
+C930 c1_1/p Gnd 5.03fF
+C931 xor_5/nand_2/a_7_0# Gnd 0.06fF
+C932 xor_5/nand_2/out Gnd 0.09fF
+C933 xor_5/nand_2/a_0_0# Gnd 0.05fF
+C934 xor_5/nand_0/out Gnd 0.40fF
+C935 xor_5/nand_2/w_n6_17# Gnd 1.16fF
+C936 xor_5/nand_1/a_7_0# Gnd 0.06fF
+C937 xor_5/nand_2/A Gnd 0.89fF
+C938 xor_5/nand_1/a_0_0# Gnd 0.05fF
+C939 xor_5/nand_1/A Gnd 0.31fF
+C940 xor_5/m1_75_n60# Gnd 0.29fF
+C941 xor_5/nand_1/w_n6_17# Gnd 1.16fF
+C942 xor_5/nand_0/a_7_0# Gnd 0.06fF
+C943 xor_5/nand_0/a_0_0# Gnd 0.05fF
+C944 xor_5/nand_0/w_n6_17# Gnd 1.16fF
+C945 xor_5/m1_33_10# Gnd 0.10fF
+C946 xor_5/weakinv_0/w_n6_20# Gnd 0.65fF
+C947 xor_5/nand_0/A Gnd 0.83fF
+C948 xor_5/weakinv_1/w_n6_20# Gnd 0.65fF
+C949 c1_0/a_n6_1# Gnd 0.00fF
+C950 m1_340_19# Gnd 0.36fF
+C951 c1_0/p Gnd 1.58fF
+C952 c1_0/g Gnd 0.34fF
+C953 c1_0/w_n28_n9# Gnd 1.35fF
+C954 c1_0/c Gnd 0.51fF
+C955 c1_0/inv_0/w_n6_20# Gnd 0.65fF
+C956 xor_4/m3_3_n44# Gnd 0.06fF
+C957 xor_4/m3_n28_n43# Gnd 0.01fF
+C958 xor_4/m3_33_n10# Gnd 0.04fF
+C959 xor_4/m1_3_n43# Gnd 0.41fF
+C960 xor_4/nand_2/a_7_0# Gnd 0.06fF
+C961 xor_4/nand_2/out Gnd 0.09fF
+C962 xor_4/nand_2/a_0_0# Gnd 0.05fF
+C963 xor_4/nand_0/out Gnd 0.40fF
+C964 xor_4/nand_2/w_n6_17# Gnd 1.16fF
+C965 xor_4/nand_1/a_7_0# Gnd 0.06fF
+C966 xor_4/nand_2/A Gnd 0.89fF
+C967 xor_4/nand_1/a_0_0# Gnd 0.05fF
+C968 xor_4/nand_1/A Gnd 0.31fF
+C969 xor_4/m1_75_n60# Gnd 0.29fF
+C970 xor_4/nand_1/w_n6_17# Gnd 1.16fF
+C971 xor_4/nand_0/a_7_0# Gnd 0.06fF
+C972 xor_4/nand_0/a_0_0# Gnd 0.05fF
+C973 xor_4/nand_0/w_n6_17# Gnd 1.16fF
+C974 xor_4/m1_33_10# Gnd 0.10fF
+C975 xor_4/weakinv_0/w_n6_20# Gnd 0.65fF
+C976 xor_4/nand_0/A Gnd 0.83fF
+C977 xor_4/weakinv_1/w_n6_20# Gnd 0.65fF
+C978 xor_3/m3_3_n44# Gnd 0.06fF
+C979 xor_3/m3_n28_n43# Gnd 0.01fF
+C980 xor_3/m3_33_n10# Gnd 0.04fF
+C981 xor_3/m1_3_n43# Gnd 0.41fF
+C982 xor_3/nand_2/a_7_0# Gnd 0.06fF
+C983 xor_3/nand_2/a_0_0# Gnd 0.05fF
+C984 xor_3/nand_0/out Gnd 0.40fF
+C985 xor_3/nand_2/w_n6_17# Gnd 1.16fF
+C986 xor_3/nand_1/a_7_0# Gnd 0.06fF
+C987 xor_3/nand_2/A Gnd 0.89fF
+C988 xor_3/nand_1/a_0_0# Gnd 0.05fF
+C989 xor_3/nand_1/A Gnd 0.31fF
+C990 xor_3/m1_75_n60# Gnd 0.29fF
+C991 xor_3/nand_1/w_n6_17# Gnd 1.16fF
+C992 xor_3/nand_0/a_7_0# Gnd 0.06fF
+C993 xor_3/nand_0/a_0_0# Gnd 0.05fF
+C994 xor_3/nand_0/w_n6_17# Gnd 1.16fF
+C995 xor_3/m1_33_10# Gnd 0.10fF
+C996 xor_3/weakinv_0/w_n6_20# Gnd 0.65fF
+C997 xor_3/nand_0/A Gnd 0.83fF
+C998 xor_3/weakinv_1/w_n6_20# Gnd 0.65fF
+C999 xor_2/m3_3_n44# Gnd 0.06fF
+C1000 xor_2/m3_n28_n43# Gnd 0.01fF
+C1001 xor_2/m3_33_n10# Gnd 0.04fF
+C1002 xor_2/m1_3_n43# Gnd 0.41fF
+C1003 xor_2/nand_2/a_7_0# Gnd 0.06fF
+C1004 xor_2/nand_2/out Gnd 0.10fF
+C1005 xor_2/nand_2/a_0_0# Gnd 0.05fF
+C1006 xor_2/nand_0/out Gnd 0.40fF
+C1007 xor_2/nand_2/w_n6_17# Gnd 1.16fF
+C1008 xor_2/nand_1/a_7_0# Gnd 0.06fF
+C1009 xor_2/nand_2/A Gnd 0.89fF
+C1010 xor_2/nand_1/a_0_0# Gnd 0.05fF
+C1011 xor_2/nand_1/A Gnd 0.31fF
+C1012 xor_2/m1_75_n60# Gnd 0.29fF
+C1013 xor_2/nand_1/w_n6_17# Gnd 1.16fF
+C1014 xor_2/nand_0/a_7_0# Gnd 0.06fF
+C1015 xor_2/nand_0/a_0_0# Gnd 0.05fF
+C1016 xor_2/nand_0/w_n6_17# Gnd 1.16fF
+C1017 xor_2/m1_33_10# Gnd 0.10fF
+C1018 xor_2/weakinv_0/w_n6_20# Gnd 0.65fF
+C1019 xor_2/nand_0/A Gnd 0.83fF
+C1020 xor_2/weakinv_1/w_n6_20# Gnd 0.65fF
+C1021 xor_1/m3_3_n44# Gnd 0.06fF
+C1022 xor_1/m3_n28_n43# Gnd 0.01fF
+C1023 xor_1/m3_33_n10# Gnd 0.04fF
+C1024 xor_1/m1_3_n43# Gnd 0.41fF
+C1025 xor_1/B Gnd 0.33fF
+C1026 xor_1/nand_2/a_7_0# Gnd 0.06fF
+C1027 xor_1/nand_2/out Gnd 0.02fF
+C1028 xor_1/nand_2/a_0_0# Gnd 0.05fF
+C1029 xor_1/nand_0/out Gnd 0.40fF
+C1030 xor_1/nand_2/w_n6_17# Gnd 1.16fF
+C1031 xor_1/nand_1/a_7_0# Gnd 0.06fF
+C1032 xor_1/nand_2/A Gnd 0.89fF
+C1033 xor_1/nand_1/a_0_0# Gnd 0.05fF
+C1034 xor_1/nand_1/A Gnd 0.31fF
+C1035 xor_1/m1_75_n60# Gnd 0.29fF
+C1036 xor_1/nand_1/w_n6_17# Gnd 1.16fF
+C1037 xor_1/nand_0/a_7_0# Gnd 0.06fF
+C1038 xor_1/nand_0/a_0_0# Gnd 0.05fF
+C1039 xor_1/nand_0/w_n6_17# Gnd 1.16fF
+C1040 xor_1/m1_33_10# Gnd 0.10fF
+C1041 xor_1/weakinv_0/w_n6_20# Gnd 0.65fF
+C1042 xor_1/nand_0/A Gnd 0.83fF
+C1043 xor_1/weakinv_1/w_n6_20# Gnd 0.65fF
+C1044 xor_0/m3_3_n44# Gnd 0.06fF
+C1045 xor_0/m3_n28_n43# Gnd 0.01fF
+C1046 xor_0/m3_33_n10# Gnd 0.04fF
+C1047 xor_0/m1_3_n43# Gnd 0.41fF
+C1048 xor_0/B Gnd 0.18fF
+C1049 xor_0/nand_2/a_7_0# Gnd 0.06fF
+C1050 xor_0/nand_2/a_0_0# Gnd 0.05fF
+C1051 xor_0/nand_0/out Gnd 0.40fF
+C1052 xor_0/nand_2/w_n6_17# Gnd 1.16fF
+C1053 xor_0/nand_1/a_7_0# Gnd 0.06fF
+C1054 xor_0/nand_2/A Gnd 0.89fF
+C1055 xor_0/nand_1/a_0_0# Gnd 0.05fF
+C1056 xor_0/nand_1/A Gnd 0.31fF
+C1057 xor_0/m1_75_n60# Gnd 0.29fF
+C1058 xor_0/nand_1/w_n6_17# Gnd 1.16fF
+C1059 xor_0/nand_0/a_7_0# Gnd 0.06fF
+C1060 xor_0/nand_0/a_0_0# Gnd 0.05fF
+C1061 xor_0/nand_0/w_n6_17# Gnd 1.16fF
+C1062 xor_0/m1_33_10# Gnd 0.10fF
+C1063 xor_0/weakinv_0/w_n6_20# Gnd 0.65fF
+C1064 xor_0/nand_0/A Gnd 0.83fF
+C1065 xor_0/weakinv_1/w_n6_20# Gnd 0.65fF
+
+.tran 2p 10n
+
+.control
+run
+let vcin  = v("c1_0/a_n2_n19#") + 10
+let vs0   = v("xor_4/nand_2/out") + 8
+let vs1   = v("xor_5/nand_2/out") + 6
+let vs2   = v("xor_6/nand_2/out") + 4
+let vs3   = v("xor_7/nand_2/out") + 2
+let vcout = v("c1_3/c")
+plot vcin vs0 vs1 vs2 vs3 vcout
+.endc
+.end

@@ -1,0 +1,31 @@
+.include TSMC_180nm.txt
+
+.param W =0.36u
+.param Wp = 0.45u
+.param L = 0.18u
+
+.global vdd gnd
+VDD vdd gnd 1.8
+
+.subckt inv_weak y x
+MP1 y x vdd vdd CMOSP W={0.5*Wp} L={L} AS={1.25*Wp*L} AD={1.25*Wp*L} PS={5*L+Wp} PD={5*L+Wp}
+MN1 y x gnd gnd CMOSN W={0.5*W} L={L} AS={1.25*W*L} AD={1.25*W*L} PS={5*L+W} PD={5*L+W}
+.ends inv_weak
+
+Vin in gnd PULSE(0 1.8 1n 50p 50p 2n 4n)
+X1 out in inv_weak
+
+.tran 1p 6n
+.control
+run
+let vin = v(in)
+let vout = v(out)
+
+meas tran tphl TRIG vin VAL=0.9 RISE=1 TARG vout VAL=0.9 FALL=1
+meas tran tplh TRIG vin VAL=0.9 FALL=1 TARG vout VAL=0.9 RISE=1
+let tp = (tphl + tplh) / 2
+print tphl tplh tp
+
+plot vin vout
+.endc
+.end

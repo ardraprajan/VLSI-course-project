@@ -1,0 +1,64 @@
+* SPICE3 file created from xor.ext - technology: scmos
+
+.include TSMC_180nm.txt
+.option scale=0.09u
+.global vdd gnd
+
+VDD vdd gnd 1.8
+Vvdd nand_2/vdd vdd 0
+Vfix0 nand_0/a_0_0# nand_0/out 0
+Vfix1 nand_1/a_0_0# nand_2/A 0
+Vfix2 nand_2/a_0_0# nand_2/out 0
+Vfix3 m1_33_10# nand_1/A 0
+Vfix4 m1_3_n43# m1_75_n60# 0
+
+VA m1_0_15# gnd PULSE(0 1.8 1n 50p 50p 2n 4n)
+VB m1_3_n43# gnd PULSE(0 1.8 2n 50p 50p 4n 8n)
+
+M1000 m1_33_10# m1_0_15# nand_2/vdd weakinv_0/w_n6_20# CMOSP w=5 l=2
++  ad=25 pd=20 as=200 ps=160
+M1001 m1_33_10# m1_0_15# GND Gnd CMOSN w=4 l=2
++  ad=20 pd=18 as=115 ps=96
+M1002 nand_0/A m1_3_n43# nand_2/vdd weakinv_1/w_n6_20# CMOSP w=5 l=2
++  ad=25 pd=20 as=0 ps=0
+M1003 nand_0/A m1_3_n43# GND Gnd CMOSN w=4 l=2
++  ad=20 pd=18 as=0 ps=0
+M1004 nand_2/vdd m1_0_15# nand_0/a_0_0# nand_0/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+M1005 nand_0/a_7_0# m1_0_15# nand_0/a_0_0# Gnd CMOSN w=5 l=2
++  ad=50 pd=40 as=25 ps=20
+M1006 GND nand_0/A nand_0/a_7_0# Gnd CMOSN w=5 l=2
++  ad=0 pd=0 as=0 ps=0
+M1007 nand_2/vdd nand_0/A nand_0/out nand_0/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+M1008 nand_2/vdd m1_75_n60# nand_1/a_0_0# nand_1/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+M1009 nand_1/a_7_0# m1_75_n60# nand_1/a_0_0# Gnd CMOSN w=5 l=2
++  ad=50 pd=40 as=25 ps=20
+M1010 GND nand_1/A nand_1/a_7_0# Gnd CMOSN w=5 l=2
++  ad=0 pd=0 as=0 ps=0
+M1011 nand_2/vdd nand_1/A nand_2/A nand_1/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+M1012 nand_2/vdd nand_0/out nand_2/a_0_0# nand_2/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+M1013 nand_2/a_7_0# nand_0/out nand_2/a_0_0# Gnd CMOSN w=5 l=2
++  ad=50 pd=40 as=25 ps=20
+M1014 GND nand_2/A nand_2/a_7_0# Gnd CMOSN w=5 l=2
++  ad=0 pd=0 as=0 ps=0
+M1015 nand_2/vdd nand_2/A nand_2/out nand_2/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+C0 GND Gnd 2.28fF
+C1 nand_2/vdd Gnd 1.05fF
+C2 nand_2/w_n6_17# Gnd 1.16fF
+C3 nand_1/w_n6_17# Gnd 1.16fF
+C4 nand_0/w_n6_17# Gnd 1.16fF
+
+.tran 1p 10n
+.control
+run
+let vinA = v("m1_0_15#") + 4
+let vinB = v("m1_3_n43#") + 2
+let vout = v("nand_2/out")
+plot vinA vinB vout
+.endc
+.end

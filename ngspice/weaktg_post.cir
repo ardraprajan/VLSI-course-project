@@ -1,0 +1,29 @@
+* SPICE3 file created from weaktransmission.ext - technology: scmos
+.include TSMC_180nm.txt
+.option scale=0.09u
+.global vdd gnd
+
+VDD vdd gnd 1.8
+Ven a_5_n9# gnd 1.8
+Venb Abar gnd 0
+Vin cin gnd PULSE(0 1.8 1n 50p 50p 2n 4n)
+
+M1000 cout Abar cin w_n6_17# CMOSP w=5 l=2
++  ad=25 pd=20 as=25 ps=20
+M1001 cout a_5_n9# cin Gnd CMOSN w=4 l=2
++  ad=20 pd=18 as=20 ps=18
+
+.tran 1p 6n
+.control
+run
+let vin = v(cin)
+let vout = v(cout)
+
+meas tran tplh TRIG vin VAL=0.9 RISE=1 TARG vout VAL=0.9 RISE=1
+meas tran tphl TRIG vin VAL=0.9 FALL=1 TARG vout VAL=0.9 FALL=1
+let tp = (tplh + tphl) / 2
+print tplh tphl tp
+
+plot vin vout
+.endc
+.end

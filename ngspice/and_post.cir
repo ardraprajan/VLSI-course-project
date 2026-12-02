@@ -1,0 +1,34 @@
+* SPICE3 file created from and.ext - technology: scmos
+.include TSMC_180nm.txt
+.option scale=0.09u
+.global vdd gnd
+
+VDD vdd gnd 1.8
+Vvdd nand_0/vdd vdd 0
+Vfix nand_0/a_0_0# nand_0/out 0
+
+VA nand_0/A gnd PULSE(0 1.8 1n 50p 50p 2n 4n)
+VB nand_0/a_5_n3# gnd PULSE(0 1.8 2n 50p 50p 4n 8n)
+
+M1000 weakinv_0/a_7_8# nand_0/out nand_0/vdd weakinv_0/w_n6_20# CMOSP w=5 l=2
++  ad=25 pd=20 as=75 ps=60
+M1001 weakinv_0/a_7_8# nand_0/out GND Gnd CMOSN w=4 l=2
++  ad=20 pd=18 as=45 ps=38
+M1002 nand_0/vdd nand_0/a_5_n3# nand_0/a_0_0# nand_0/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+M1003 nand_0/a_7_0# nand_0/a_5_n3# nand_0/a_0_0# Gnd CMOSN w=5 l=2
++  ad=50 pd=40 as=25 ps=20
+M1004 GND nand_0/A nand_0/a_7_0# Gnd CMOSN w=5 l=2
++  ad=0 pd=0 as=0 ps=0
+M1005 nand_0/vdd nand_0/A nand_0/out nand_0/w_n6_17# CMOSP w=5 l=2
++  ad=0 pd=0 as=25 ps=20
+
+.tran 1p 10n
+.control
+run
+let vinA = v("nand_0/a") + 4
+let vinB = v("nand_0/a_5_n3#") + 2
+let vout = v("weakinv_0/a_7_8#")
+plot vinA vinB vout
+.endc
+.end
